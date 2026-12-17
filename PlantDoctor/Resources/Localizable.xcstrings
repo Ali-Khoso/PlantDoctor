@@ -1,0 +1,1310 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "About" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تعارف"
+          }
+        }
+      }
+    },
+    "All analysis happens on your device" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تمام جانچ آپ کے اپنے فون پر ہوتی ہے"
+          }
+        }
+      }
+    },
+    "Analyze" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "جانچ کریں"
+          }
+        }
+      }
+    },
+    "App version" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ایپ کا ورژن"
+          }
+        }
+      }
+    },
+    "Ask about this disease" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اس بیماری کے بارے میں پوچھیں"
+          }
+        }
+      }
+    },
+    "Camera access is off" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کیمرے کی اجازت بند ہے"
+          }
+        }
+      }
+    },
+    "Camera is restricted" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کیمرے پر پابندی ہے"
+          }
+        }
+      }
+    },
+    "Camera preview" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کیمرے کا منظر"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "منسوخ کریں"
+          }
+        }
+      }
+    },
+    "Care tips" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "دیکھ بھال کے مشورے"
+          }
+        }
+      }
+    },
+    "Causes" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "وجوہات"
+          }
+        }
+      }
+    },
+    "Check a leaf in seconds" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "چند سیکنڈ میں پتا جانچیں"
+          }
+        }
+      }
+    },
+    "Choose a photo from your library instead." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اس کے بجائے اپنی لائبریری سے تصویر چنیں۔"
+          }
+        }
+      }
+    },
+    "Choose from Library" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "لائبریری سے چنیں"
+          }
+        }
+      }
+    },
+    "Clear all" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "سب صاف کریں"
+          }
+        }
+      }
+    },
+    "Clear history" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "سابقہ ریکارڈ صاف کریں"
+          }
+        }
+      }
+    },
+    "Close camera" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کیمرا بند کریں"
+          }
+        }
+      }
+    },
+    "Confidence" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یقین"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "آگے بڑھیں"
+          }
+        }
+      }
+    },
+    "Dataset" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ڈیٹا سیٹ"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "حذف کریں"
+          }
+        }
+      }
+    },
+    "Delete All" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "سب حذف کریں"
+          }
+        }
+      }
+    },
+    "Delete all saved scans?" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تمام محفوظ اسکین حذف کریں؟"
+          }
+        }
+      }
+    },
+    "Demo model: results are not real" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ڈیمو ماڈل: نتائج اصلی نہیں ہیں"
+          }
+        }
+      }
+    },
+    "Disease detected" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بیماری پائی گئی"
+          }
+        }
+      }
+    },
+    "Every photo is analyzed on your iPhone. Nothing is uploaded, and no internet is needed." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ہر تصویر کی جانچ آپ کے آئی فون پر ہوتی ہے۔ کچھ اپ لوڈ نہیں ہوتا اور انٹرنیٹ کی ضرورت نہیں۔"
+          }
+        }
+      }
+    },
+    "Find bright, even light" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تیز اور یکساں روشنی میں تصویر لیں"
+          }
+        }
+      }
+    },
+    "Flash" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "فلیش"
+          }
+        }
+      }
+    },
+    "For the best result" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بہترین نتیجے کے لیے"
+          }
+        }
+      }
+    },
+    "General guidance only. For serious cases, ask your local agricultural extension officer." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ صرف عمومی رہنمائی ہے۔ سنگین صورت میں اپنے مقامی زرعی توسیعی افسر سے پوچھیں۔"
+          }
+        }
+      }
+    },
+    "Get Started" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "شروع کریں"
+          }
+        }
+      }
+    },
+    "Get closer to the leaf" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پتے کے قریب جائیں"
+          }
+        }
+      }
+    },
+    "Healthy" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "صحت مند"
+          }
+        }
+      }
+    },
+    "Healthy plant care tips" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "صحت مند پودے کی دیکھ بھال"
+          }
+        }
+      }
+    },
+    "Healthy plants start here" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "صحت مند پودوں کا آغاز یہاں سے"
+          }
+        }
+      }
+    },
+    "High severity" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "زیادہ شدید"
+          }
+        }
+      }
+    },
+    "History" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ریکارڈ"
+          }
+        }
+      }
+    },
+    "History is not available" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ریکارڈ دستیاب نہیں"
+          }
+        }
+      }
+    },
+    "Hold steady and keep it sharp" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ہاتھ ساکن رکھیں تاکہ تصویر صاف آئے"
+          }
+        }
+      }
+    },
+    "Known limits" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "معلوم حدود"
+          }
+        }
+      }
+    },
+    "Language" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "زبان"
+          }
+        }
+      }
+    },
+    "Let one leaf fill the frame" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ایک پتے سے پورا فریم بھریں"
+          }
+        }
+      }
+    },
+    "Library" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "لائبریری"
+          }
+        }
+      }
+    },
+    "Looking at the leaf…" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پتے کو دیکھا جا رہا ہے…"
+          }
+        }
+      }
+    },
+    "Low severity" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کم شدید"
+          }
+        }
+      }
+    },
+    "Meet your plant doctor" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اپنے پودوں کے ڈاکٹر سے ملیں"
+          }
+        }
+      }
+    },
+    "Model" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ماڈل"
+          }
+        }
+      }
+    },
+    "Model version" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ماڈل کا ورژن"
+          }
+        }
+      }
+    },
+    "Moderate severity" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "درمیانی شدت"
+          }
+        }
+      }
+    },
+    "Move to better light" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بہتر روشنی میں جائیں"
+          }
+        }
+      }
+    },
+    "No camera found" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کوئی کیمرا نہیں ملا"
+          }
+        }
+      }
+    },
+    "No matches" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کوئی نتیجہ نہیں"
+          }
+        }
+      }
+    },
+    "No scans yet" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ابھی کوئی اسکین نہیں"
+          }
+        }
+      }
+    },
+    "Not sure" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یقین نہیں"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ٹھیک ہے"
+          }
+        }
+      }
+    },
+    "Off" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بند"
+          }
+        }
+      }
+    },
+    "On" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "چالو"
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "سیٹنگز کھولیں"
+          }
+        }
+      }
+    },
+    "Other possibilities" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "دیگر امکانات"
+          }
+        }
+      }
+    },
+    "Overview" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "خلاصہ"
+          }
+        }
+      }
+    },
+    "Page %lld of %lld" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page %1$lld of %2$lld"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "صفحہ %1$lld از %2$lld"
+          }
+        }
+      }
+    },
+    "Place the leaf inside the frame" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پتے کو فریم کے اندر رکھیں"
+          }
+        }
+      }
+    },
+    "Plant Doctor" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پلانٹ ڈاکٹر"
+          }
+        }
+      }
+    },
+    "Plant assistant" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پودوں کا معاون"
+          }
+        }
+      }
+    },
+    "Plant or disease" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پودا یا بیماری"
+          }
+        }
+      }
+    },
+    "Possible matches" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ممکنہ نتائج"
+          }
+        }
+      }
+    },
+    "Prevention" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "بچاؤ"
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "رازداری"
+          }
+        }
+      }
+    },
+    "Private by design" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "مکمل رازداری"
+          }
+        }
+      }
+    },
+    "Result" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "نتیجہ"
+          }
+        }
+      }
+    },
+    "Sample leaf %lld" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "نمونے کا پتا %lld"
+          }
+        }
+      }
+    },
+    "Save scans to history" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اسکین ریکارڈ میں محفوظ کریں"
+          }
+        }
+      }
+    },
+    "Save to History" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ریکارڈ میں محفوظ کریں"
+          }
+        }
+      }
+    },
+    "Saved scans stay on this iPhone until you delete them." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "محفوظ اسکین اسی آئی فون پر رہتے ہیں جب تک آپ انہیں حذف نہ کریں۔"
+          }
+        }
+      }
+    },
+    "Saved to History" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ریکارڈ میں محفوظ ہو گیا"
+          }
+        }
+      }
+    },
+    "Scan" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اسکین"
+          }
+        }
+      }
+    },
+    "Scan Again" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "دوبارہ اسکین کریں"
+          }
+        }
+      }
+    },
+    "Scan a leaf and it will appear here." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پتا اسکین کریں، وہ یہاں نظر آئے گا۔"
+          }
+        }
+      }
+    },
+    "Scan a leaf to see what may be wrong, with clear steps to help your plant recover." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پتا اسکین کریں اور جانیں کہ مسئلہ کیا ہو سکتا ہے، ساتھ ہی پودے کو ٹھیک کرنے کے آسان طریقے۔"
+          }
+        }
+      }
+    },
+    "Scanned leaf photo" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اسکین کیے گئے پتے کی تصویر"
+          }
+        }
+      }
+    },
+    "Selected leaf photo" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "چنی گئی پتے کی تصویر"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "سیٹنگز"
+          }
+        }
+      }
+    },
+    "Signs of a healthy plant" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "صحت مند پودے کی نشانیاں"
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "چھوڑیں"
+          }
+        }
+      }
+    },
+    "Something went wrong" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کچھ غلط ہو گیا"
+          }
+        }
+      }
+    },
+    "Symptoms" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "علامات"
+          }
+        }
+      }
+    },
+    "System" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "سسٹم"
+          }
+        }
+      }
+    },
+    "Take Photo" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تصویر لیں"
+          }
+        }
+      }
+    },
+    "Take a good photo" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اچھی تصویر لیں"
+          }
+        }
+      }
+    },
+    "Take a photo to find out what may be wrong and how to help your plant." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تصویر لے کر جانیں کہ مسئلہ کیا ہو سکتا ہے اور پودے کی مدد کیسے کریں۔"
+          }
+        }
+      }
+    },
+    "The app does not use the internet." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ایپ انٹرنیٹ استعمال نہیں کرتی۔"
+          }
+        }
+      }
+    },
+    "The camera is not available on this device." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اس ڈیوائس پر کیمرا دستیاب نہیں۔"
+          }
+        }
+      }
+    },
+    "The demo model returns made-up results until the trained model is added." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تربیت یافتہ ماڈل شامل ہونے تک ڈیمو ماڈل فرضی نتائج دیتا ہے۔"
+          }
+        }
+      }
+    },
+    "The model is designed for the PlantVillage dataset by Hughes and Salathé (2015), with 38 classes across 14 crops." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ ماڈل Hughes اور Salathé (2015) کے PlantVillage ڈیٹا سیٹ کے لیے بنایا گیا ہے، جس میں 14 فصلوں کی 38 اقسام ہیں۔"
+          }
+        }
+      }
+    },
+    "The photo could not be analyzed. Please try again." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تصویر کی جانچ نہیں ہو سکی۔ دوبارہ کوشش کریں۔"
+          }
+        }
+      }
+    },
+    "The photo could not be taken. Please try again." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تصویر نہیں لی جا سکی۔ دوبارہ کوشش کریں۔"
+          }
+        }
+      }
+    },
+    "The photo stays on your iPhone." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تصویر آپ کے آئی فون پر ہی رہتی ہے۔"
+          }
+        }
+      }
+    },
+    "The plant library could not be loaded. Please reinstall the app." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پودوں کی لائبریری لوڈ نہیں ہو سکی۔ ایپ دوبارہ انسٹال کریں۔"
+          }
+        }
+      }
+    },
+    "The plant model could not be loaded. Please restart the app." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پودوں کا ماڈل لوڈ نہیں ہو سکا۔ ایپ دوبارہ کھولیں۔"
+          }
+        }
+      }
+    },
+    "The training photos show single leaves on plain backgrounds. Results on photos taken outdoors will be less accurate." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تربیتی تصاویر میں سادہ پس منظر پر ایک ایک پتا ہے۔ باہر لی گئی تصاویر کے نتائج کم درست ہوں گے۔"
+          }
+        }
+      }
+    },
+    "There are no accounts, ads or tracking." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کوئی اکاؤنٹ، اشتہار یا ٹریکنگ نہیں۔"
+          }
+        }
+      }
+    },
+    "This cannot be undone." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اسے واپس نہیں لایا جا سکتا۔"
+          }
+        }
+      }
+    },
+    "This iPhone does not allow camera use. You can still choose a photo from your library." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "اس آئی فون پر کیمرے کے استعمال کی اجازت نہیں۔ آپ پھر بھی لائبریری سے تصویر چن سکتے ہیں۔"
+          }
+        }
+      }
+    },
+    "This is an AI estimate, not a professional diagnosis." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ مصنوعی ذہانت کا اندازہ ہے، کسی ماہر کی تشخیص نہیں۔"
+          }
+        }
+      }
+    },
+    "This photo could not be opened. Please try another one." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ تصویر نہیں کھل سکی۔ کوئی اور آزمائیں۔"
+          }
+        }
+      }
+    },
+    "This scan is no longer available" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "یہ اسکین اب دستیاب نہیں"
+          }
+        }
+      }
+    },
+    "Treatment" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "علاج"
+          }
+        }
+      }
+    },
+    "Try a sample leaf" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "نمونے کا پتا آزمائیں"
+          }
+        }
+      }
+    },
+    "Try another photo" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "دوسری تصویر آزمائیں"
+          }
+        }
+      }
+    },
+    "Try another plant or disease name." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "کسی اور پودے یا بیماری کا نام آزمائیں۔"
+          }
+        }
+      }
+    },
+    "Turn on camera access in Settings to scan leaves, or choose a photo from your library." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پتے اسکین کرنے کے لیے سیٹنگز میں کیمرے کی اجازت دیں، یا لائبریری سے تصویر چنیں۔"
+          }
+        }
+      }
+    },
+    "Use one leaf and fill the frame" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ایک پتا لیں اور پورا فریم بھریں"
+          }
+        }
+      }
+    },
+    "Use one leaf, fill the frame, and shoot in bright, even light. A plain background works best." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ایک پتا لیں، پورا فریم بھریں اور تیز، یکساں روشنی میں تصویر لیں۔ سادہ پس منظر بہترین ہے۔"
+          }
+        }
+      }
+    },
+    "View Details" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "تفصیلات دیکھیں"
+          }
+        }
+      }
+    },
+    "We could not identify this leaf with confidence." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "ہم یقین سے اس پتے کی شناخت نہیں کر سکے۔"
+          }
+        }
+      }
+    },
+    "Your history could not be updated. Please try again." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "آپ کا ریکارڈ اپ ڈیٹ نہیں ہو سکا۔ دوبارہ کوشش کریں۔"
+          }
+        }
+      }
+    },
+    "Your photo" : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "آپ کی تصویر"
+          }
+        }
+      }
+    },
+    "Your photos are never uploaded." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "آپ کی تصاویر کبھی اپ لوڈ نہیں ہوتیں۔"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

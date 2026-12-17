@@ -1,0 +1,40 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plant Doctor"
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "پلانٹ ڈاکٹر"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plant Doctor uses the camera to photograph a leaf. Photos are analyzed on your iPhone and never uploaded."
+          }
+        },
+        "ur" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "پلانٹ ڈاکٹر پتے کی تصویر لینے کے لیے کیمرا استعمال کرتا ہے۔ تصاویر کی جانچ آپ کے آئی فون پر ہوتی ہے اور کبھی اپ لوڈ نہیں ہوتیں۔"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
