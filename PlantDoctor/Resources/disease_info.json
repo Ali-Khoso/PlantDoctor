@@ -1,0 +1,2380 @@
+{
+  "Apple___Apple_scab": {
+    "plantName": {
+      "en": "Apple",
+      "ur": "سیب"
+    },
+    "displayName": {
+      "en": "Apple scab",
+      "ur": "سیب کا کھرنڈ (اسکیب)"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A fungal disease that marks leaves and fruit with dark, velvety spots. It is most active in cool, wet spring weather.",
+      "ur": "ایک پھپھوندی کی بیماری جو پتوں اور پھل پر گہرے مخملی دھبے بناتی ہے۔ یہ ٹھنڈے اور گیلے موسمِ بہار میں سب سے زیادہ پھیلتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Olive-green to black velvety spots on leaves",
+        "Leaves turn yellow and drop early",
+        "Dark, corky or cracked patches on fruit"
+      ],
+      "ur": [
+        "پتوں پر زیتونی سبز سے سیاہ مخملی دھبے",
+        "پتے پیلے ہو کر وقت سے پہلے گر جاتے ہیں",
+        "پھل پر گہرے، کھردرے یا پھٹے ہوئے نشان"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Venturia inaequalis, which survives winter in fallen leaves",
+        "Long periods of wet leaves in spring"
+      ],
+      "ur": [
+        "پھپھوندی Venturia inaequalis جو گرے ہوئے پتوں میں سردیاں گزارتی ہے",
+        "بہار میں پتوں کا دیر تک گیلا رہنا"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Collect and destroy fallen leaves and infected fruit",
+        "Prune crowded branches so leaves dry quickly",
+        "If scab returns every year, use a fungicide approved locally for apples from bud break, following the label"
+      ],
+      "ur": [
+        "گرے ہوئے پتے اور متاثرہ پھل اکٹھے کر کے تلف کریں",
+        "گھنی شاخیں کاٹیں تاکہ پتے جلد خشک ہوں",
+        "اگر بیماری ہر سال آئے تو کلیاں کھلنے سے سیب کے لیے مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Plant scab-resistant varieties",
+        "Water at the base, not over the leaves",
+        "Clear leaf litter every autumn"
+      ],
+      "ur": [
+        "بیماری کے خلاف مزاحم اقسام لگائیں",
+        "پانی جڑوں میں دیں، پتوں پر نہیں",
+        "ہر خزاں میں گرے ہوئے پتے صاف کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Apple___Black_rot": {
+    "plantName": {
+      "en": "Apple",
+      "ur": "سیب"
+    },
+    "displayName": {
+      "en": "Black rot",
+      "ur": "سیاہ سڑن"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A fungal disease that spots leaves, rots fruit and causes sunken cankers on branches.",
+      "ur": "ایک پھپھوندی کی بیماری جو پتوں پر دھبے، پھل میں سڑن اور شاخوں پر دھنسے ہوئے زخم پیدا کرتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Purple-edged leaf spots with a tan centre, like a frog's eye",
+        "Brown to black rot on fruit, often in rings",
+        "Sunken, reddish-brown cankers on branches"
+      ],
+      "ur": [
+        "پتوں پر جامنی کنارے اور بھورے مرکز والے دھبے، مینڈک کی آنکھ جیسے",
+        "پھل پر بھوری سے سیاہ سڑن، اکثر دائروں کی شکل میں",
+        "شاخوں پر دھنسے ہوئے سرخی مائل بھورے زخم"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Botryosphaeria obtusa",
+        "Dead wood and old dried fruit left on the tree",
+        "Wounds and stress that let the fungus in"
+      ],
+      "ur": [
+        "پھپھوندی Botryosphaeria obtusa",
+        "درخت پر رہ جانے والی مردہ لکڑی اور سوکھے پھل",
+        "زخم اور کمزوری جن سے پھپھوندی اندر داخل ہوتی ہے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Prune out dead and cankered branches well below the damage, in dry weather",
+        "Remove all dried, shrivelled fruit from the tree and ground",
+        "Destroy the prunings instead of leaving them nearby",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "خشک موسم میں مردہ اور زخمی شاخیں متاثرہ حصے سے کافی نیچے سے کاٹیں",
+        "درخت اور زمین سے تمام سوکھے، سکڑے ہوئے پھل ہٹا دیں",
+        "کٹی ہوئی شاخیں پاس چھوڑنے کے بجائے تلف کریں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Clean pruning tools between trees",
+        "Keep trees watered and fed so they are not stressed",
+        "Protect bark from injury"
+      ],
+      "ur": [
+        "ایک درخت سے دوسرے پر جانے سے پہلے اوزار صاف کریں",
+        "درختوں کو مناسب پانی اور کھاد دیں تاکہ وہ کمزور نہ ہوں",
+        "چھال کو زخم لگنے سے بچائیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Apple___Cedar_apple_rust": {
+    "plantName": {
+      "en": "Apple",
+      "ur": "سیب"
+    },
+    "displayName": {
+      "en": "Cedar apple rust",
+      "ur": "سیڈر ایپل زنگ"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A rust fungus that needs both apple and juniper (cedar) trees to complete its life cycle.",
+      "ur": "زنگ کی ایک پھپھوندی جسے اپنا چکر مکمل کرنے کے لیے سیب اور جونیپر (سیڈر) دونوں درختوں کی ضرورت ہوتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Bright yellow-orange spots on the upper leaf surface",
+        "Small tube-like growths under the leaf",
+        "Early leaf drop in heavy infections"
+      ],
+      "ur": [
+        "پتے کی اوپری سطح پر چمکدار پیلے نارنجی دھبے",
+        "پتے کے نیچے چھوٹی نالی نما ابھار",
+        "شدید حملے میں پتوں کا جلد گرنا"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Gymnosporangium juniperi-virginianae",
+        "Juniper or red cedar trees growing nearby",
+        "Wet, mild spring weather"
+      ],
+      "ur": [
+        "پھپھوندی Gymnosporangium juniperi-virginianae",
+        "قریب جونیپر یا سرخ سیڈر کے درختوں کا ہونا",
+        "گیلا اور معتدل موسمِ بہار"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove badly spotted leaves where practical",
+        "Cut rust galls off nearby junipers in late winter",
+        "Where rust is common, use a locally approved fungicide in spring, following the label"
+      ],
+      "ur": [
+        "جہاں ممکن ہو زیادہ دھبوں والے پتے ہٹا دیں",
+        "سردیوں کے آخر میں قریبی جونیپر سے زنگ کی گانٹھیں کاٹ دیں",
+        "جہاں زنگ عام ہو وہاں بہار میں مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Plant rust-resistant apple varieties",
+        "Avoid planting apples close to junipers",
+        "Check leaves regularly in spring"
+      ],
+      "ur": [
+        "زنگ کے خلاف مزاحم سیب کی اقسام لگائیں",
+        "سیب کو جونیپر کے قریب نہ لگائیں",
+        "بہار میں پتوں کا باقاعدگی سے معائنہ کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Apple___healthy": {
+    "plantName": {
+      "en": "Apple",
+      "ur": "سیب"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Apple trees do best with good light, open branches and steady care.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ سیب کے درخت اچھی روشنی، کھلی شاخوں اور مستقل دیکھ بھال میں بہترین رہتے ہیں۔"
+    },
+    "symptoms": {
+      "en": [
+        "Even green leaves without spots or curling"
+      ],
+      "ur": [
+        "یکساں سبز پتے، بغیر دھبوں یا مڑنے کے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Clear fallen leaves and fruit in autumn",
+        "Check leaves weekly in spring"
+      ],
+      "ur": [
+        "خزاں میں گرے ہوئے پتے اور پھل صاف کریں",
+        "بہار میں ہر ہفتے پتے دیکھیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Give the tree at least six hours of sun a day",
+        "Water deeply in dry spells and let the surface dry in between",
+        "Prune every winter to keep the centre open",
+        "Mulch around the base, but keep it off the trunk"
+      ],
+      "ur": [
+        "درخت کو روزانہ کم از کم چھ گھنٹے دھوپ دیں",
+        "خشک موسم میں گہرا پانی دیں اور درمیان میں سطح خشک ہونے دیں",
+        "ہر سردیوں میں کانٹ چھانٹ کریں تاکہ درمیان کھلا رہے",
+        "جڑ کے گرد ملچ ڈالیں مگر تنے سے دور رکھیں"
+      ]
+    }
+  },
+  "Blueberry___healthy": {
+    "plantName": {
+      "en": "Blueberry",
+      "ur": "بلیو بیری"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Blueberries need acidic soil and steady moisture.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ بلیو بیری کو تیزابی مٹی اور مستقل نمی درکار ہوتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Smooth green leaves without spots or yellow veins"
+      ],
+      "ur": [
+        "ہموار سبز پتے، بغیر دھبوں یا پیلاہٹ کے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Yellow leaves with green veins usually mean the soil is not acidic enough",
+        "Keep weeds away from the shallow roots"
+      ],
+      "ur": [
+        "سبز رگوں کے ساتھ پیلے پتے عموماً بتاتے ہیں کہ مٹی کافی تیزابی نہیں",
+        "کم گہری جڑوں کے قریب جڑی بوٹیاں نہ اگنے دیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Grow in acidic soil, around pH 4.5 to 5.5",
+        "Keep soil moist but never waterlogged",
+        "Mulch with pine bark or needles",
+        "Remove the oldest stems each winter"
+      ],
+      "ur": [
+        "تیزابی مٹی میں اگائیں، پی ایچ تقریباً 4.5 سے 5.5",
+        "مٹی نم رکھیں لیکن پانی کھڑا نہ ہونے دیں",
+        "چیڑ کی چھال یا پتیوں کا ملچ ڈالیں",
+        "ہر سردیوں میں سب سے پرانی شاخیں کاٹ دیں"
+      ]
+    }
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "plantName": {
+      "en": "Cherry",
+      "ur": "چیری"
+    },
+    "displayName": {
+      "en": "Powdery mildew",
+      "ur": "سفوفی پھپھوندی"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A fungus that covers young leaves with a white, powdery layer and slows growth.",
+      "ur": "ایک پھپھوندی جو نئے پتوں پر سفید سفوف جیسی تہہ بناتی ہے اور بڑھوتری سست کر دیتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "White powdery patches on leaves and shoots",
+        "Young leaves curl or look twisted",
+        "Weak new growth"
+      ],
+      "ur": [
+        "پتوں اور کونپلوں پر سفید سفوفی دھبے",
+        "نئے پتے مڑ جاتے ہیں یا ٹیڑھے لگتے ہیں",
+        "نئی بڑھوتری کا کمزور ہونا"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Podosphaera clandestina",
+        "Warm days, humid nights and crowded branches"
+      ],
+      "ur": [
+        "پھپھوندی Podosphaera clandestina",
+        "گرم دن، مرطوب راتیں اور گھنی شاخیں"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Cut off and destroy badly infected shoots",
+        "Thin the branches to let in air and light",
+        "If it keeps spreading, use a sulfur-based or other locally approved fungicide, following the label"
+      ],
+      "ur": [
+        "زیادہ متاثرہ کونپلیں کاٹ کر تلف کریں",
+        "ہوا اور روشنی کے لیے شاخیں چھدری کریں",
+        "اگر پھیلاؤ جاری رہے تو گندھک والی یا کوئی اور مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Avoid too much nitrogen fertilizer",
+        "Remove suckers from the base of the tree",
+        "Prune every year for good airflow"
+      ],
+      "ur": [
+        "نائٹروجن کھاد زیادہ نہ دیں",
+        "درخت کی جڑ سے نکلنے والی فالتو شاخیں ہٹائیں",
+        "ہوا کے گزر کے لیے ہر سال کانٹ چھانٹ کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Cherry_(including_sour)___healthy": {
+    "plantName": {
+      "en": "Cherry",
+      "ur": "چیری"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Cherry trees like sun, good drainage and light pruning.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ چیری کے درخت دھوپ، پانی کے اچھے نکاس اور ہلکی کانٹ چھانٹ کو پسند کرتے ہیں۔"
+    },
+    "symptoms": {
+      "en": [
+        "Glossy green leaves with clean edges"
+      ],
+      "ur": [
+        "چمکدار سبز پتے اور صاف کنارے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Use netting to protect ripening fruit from birds",
+        "Clear fallen leaves and fruit"
+      ],
+      "ur": [
+        "پکتے پھل کو پرندوں سے بچانے کے لیے جال لگائیں",
+        "گرے ہوئے پتے اور پھل صاف کریں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Plant in full sun with well-drained soil",
+        "Water deeply but let the soil drain",
+        "Prune in dry weather to avoid infection"
+      ],
+      "ur": [
+        "پوری دھوپ اور اچھے نکاس والی مٹی میں لگائیں",
+        "گہرا پانی دیں مگر مٹی کو نکاس کا موقع دیں",
+        "انفیکشن سے بچنے کے لیے خشک موسم میں کانٹ چھانٹ کریں"
+      ]
+    }
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "plantName": {
+      "en": "Corn (maize)",
+      "ur": "مکئی"
+    },
+    "displayName": {
+      "en": "Gray leaf spot",
+      "ur": "سرمئی پتوں کے دھبے"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A fungal disease of maize that forms long, rectangular grey spots. It can greatly reduce yield in warm, humid fields.",
+      "ur": "مکئی کی ایک پھپھوندی کی بیماری جو لمبے، مستطیل سرمئی دھبے بناتی ہے۔ گرم اور مرطوب کھیتوں میں پیداوار کافی کم کر سکتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Narrow, rectangular grey to tan spots between the veins",
+        "Spots start on the lower leaves and move up",
+        "Spots join and whole leaves dry out"
+      ],
+      "ur": [
+        "رگوں کے درمیان تنگ، مستطیل سرمئی یا بھورے دھبے",
+        "دھبے نچلے پتوں سے شروع ہو کر اوپر جاتے ہیں",
+        "دھبے آپس میں مل جاتے ہیں اور پورا پتا سوکھ جاتا ہے"
+      ]
+    },
+    "causes": {
+      "en": [
+        "Cercospora fungi that survive in old maize residue",
+        "Long periods of warm, humid weather",
+        "Growing maize in the same field every year"
+      ],
+      "ur": [
+        "سرکوسپورا پھپھوندی جو مکئی کی پرانی باقیات میں زندہ رہتی ہے",
+        "طویل گرم اور مرطوب موسم",
+        "ہر سال ایک ہی کھیت میں مکئی اگانا"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Check how far up the plant the spots have reached, especially before tasselling",
+        "If upper leaves are threatened, ask about a locally approved fungicide",
+        "After harvest, plough in or remove infected residue where suitable",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "دیکھیں کہ دھبے پودے پر کتنی اوپر تک پہنچے ہیں، خاص طور پر پھول آنے سے پہلے",
+        "اگر اوپری پتے خطرے میں ہوں تو مقامی طور پر منظور شدہ پھپھوندی کش دوا کے بارے میں مشورہ لیں",
+        "کٹائی کے بعد جہاں مناسب ہو متاثرہ باقیات زمین میں دبا دیں یا ہٹا دیں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Rotate with a non-cereal crop for at least one season",
+        "Choose resistant hybrids",
+        "Avoid planting too densely"
+      ],
+      "ur": [
+        "کم از کم ایک موسم غیر اناج فصل کے ساتھ ادل بدل کریں",
+        "مزاحم ہائبرڈ اقسام چنیں",
+        "بہت گھنی کاشت نہ کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Corn_(maize)___Common_rust_": {
+    "plantName": {
+      "en": "Corn (maize)",
+      "ur": "مکئی"
+    },
+    "displayName": {
+      "en": "Common rust",
+      "ur": "عام زنگ"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A fungal disease that forms small, reddish-brown pustules on both sides of maize leaves.",
+      "ur": "ایک پھپھوندی کی بیماری جو مکئی کے پتوں کی دونوں طرف چھوٹے سرخی مائل بھورے ابھار بناتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Small reddish-brown raised spots on both leaf surfaces",
+        "Rusty powder that rubs off on your fingers",
+        "Leaves turn yellow and dry when infection is heavy"
+      ],
+      "ur": [
+        "پتے کی دونوں سطحوں پر چھوٹے سرخی مائل بھورے ابھرے ہوئے دھبے",
+        "زنگ جیسا سفوف جو انگلیوں پر لگ جاتا ہے",
+        "شدید حملے میں پتے پیلے ہو کر سوکھ جاتے ہیں"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Puccinia sorghi, carried by wind",
+        "Cool to mild temperatures with dew or high humidity"
+      ],
+      "ur": [
+        "پھپھوندی Puccinia sorghi جو ہوا سے پھیلتی ہے",
+        "ٹھنڈا یا معتدل درجہ حرارت، اوس یا زیادہ نمی کے ساتھ"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Light rust on mature plants usually needs no treatment",
+        "Watch young plants and upper leaves closely",
+        "If it spreads quickly before flowering, ask about a locally approved fungicide"
+      ],
+      "ur": [
+        "تیار پودوں پر ہلکے زنگ کو عموماً علاج کی ضرورت نہیں ہوتی",
+        "چھوٹے پودوں اور اوپری پتوں پر گہری نظر رکھیں",
+        "اگر پھول آنے سے پہلے تیزی سے پھیلے تو مقامی طور پر منظور شدہ پھپھوندی کش دوا کا مشورہ لیں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Plant rust-resistant hybrids",
+        "Plant early to avoid peak rust weather",
+        "Inspect the crop every week"
+      ],
+      "ur": [
+        "زنگ کے خلاف مزاحم ہائبرڈ لگائیں",
+        "زنگ کے عروج کے موسم سے بچنے کے لیے جلد کاشت کریں",
+        "ہر ہفتے فصل کا معائنہ کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "plantName": {
+      "en": "Corn (maize)",
+      "ur": "مکئی"
+    },
+    "displayName": {
+      "en": "Northern leaf blight",
+      "ur": "شمالی پتوں کا جھلساؤ"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A fungal disease that causes long, cigar-shaped grey-green or tan patches on maize leaves.",
+      "ur": "ایک پھپھوندی کی بیماری جو مکئی کے پتوں پر لمبے، سگار جیسے سرمئی سبز یا بھورے دھبے بناتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Long, cigar-shaped patches, often several centimetres long",
+        "Dark, dusty spores on the patches in humid weather",
+        "Leaves look burnt and dry from the bottom up"
+      ],
+      "ur": [
+        "لمبے سگار نما دھبے، اکثر کئی سینٹی میٹر لمبے",
+        "مرطوب موسم میں دھبوں پر گہرے رنگ کا گرد جیسا مواد",
+        "پتے نیچے سے اوپر کی طرف جھلسے اور سوکھے لگتے ہیں"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Exserohilum turcicum, which survives in maize residue",
+        "Moderate temperatures with long wet periods"
+      ],
+      "ur": [
+        "پھپھوندی Exserohilum turcicum جو مکئی کی باقیات میں زندہ رہتی ہے",
+        "معتدل درجہ حرارت اور دیر تک گیلا پن"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Inspect the field and note how many plants and leaves are affected",
+        "If it appears before or at flowering, ask about a locally approved fungicide",
+        "Remove or plough in infected residue after harvest where suitable",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "کھیت کا معائنہ کریں اور دیکھیں کتنے پودے اور پتے متاثر ہیں",
+        "اگر پھول آنے سے پہلے یا اس وقت ظاہر ہو تو مقامی طور پر منظور شدہ پھپھوندی کش دوا کا مشورہ لیں",
+        "کٹائی کے بعد جہاں مناسب ہو متاثرہ باقیات ہٹائیں یا زمین میں دبائیں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Grow resistant hybrids",
+        "Rotate maize with other crops",
+        "Leave enough space for air to move between rows"
+      ],
+      "ur": [
+        "مزاحم ہائبرڈ اگائیں",
+        "مکئی کو دوسری فصلوں کے ساتھ ادل بدل کر کاشت کریں",
+        "قطاروں کے درمیان ہوا کے گزر کے لیے مناسب فاصلہ رکھیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Corn_(maize)___healthy": {
+    "plantName": {
+      "en": "Corn (maize)",
+      "ur": "مکئی"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Maize grows best with full sun, rich soil and steady water at flowering.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ مکئی پوری دھوپ، زرخیز مٹی اور پھول آنے پر مناسب پانی سے بہترین بڑھتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Long, even green leaves without streaks"
+      ],
+      "ur": [
+        "لمبے، یکساں سبز پتے بغیر دھاریوں کے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Rotate crops every year",
+        "Check lower leaves weekly for early spots"
+      ],
+      "ur": [
+        "ہر سال فصل تبدیل کریں",
+        "ابتدائی دھبوں کے لیے ہر ہفتے نچلے پتے دیکھیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Plant in blocks rather than one long row, for better pollination",
+        "Keep soil moist, especially when tassels and silks appear",
+        "Feed with nitrogen based on a soil test",
+        "Control weeds while plants are young"
+      ],
+      "ur": [
+        "بہتر زیرگی کے لیے ایک لمبی قطار کے بجائے بلاک کی شکل میں لگائیں",
+        "مٹی نم رکھیں، خاص طور پر پھول اور ریشے نکلنے کے وقت",
+        "مٹی کے ٹیسٹ کے مطابق نائٹروجن دیں",
+        "چھوٹے پودوں میں جڑی بوٹیاں قابو میں رکھیں"
+      ]
+    }
+  },
+  "Grape___Black_rot": {
+    "plantName": {
+      "en": "Grape",
+      "ur": "انگور"
+    },
+    "displayName": {
+      "en": "Black rot",
+      "ur": "سیاہ سڑن"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A serious fungal disease that spots grape leaves and turns berries into hard, black, shrivelled fruit.",
+      "ur": "ایک سنگین پھپھوندی کی بیماری جو انگور کے پتوں پر دھبے بناتی ہے اور دانوں کو سخت، سیاہ اور سکڑا ہوا کر دیتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Round tan spots with dark edges on leaves",
+        "Tiny black dots inside the spots",
+        "Berries turn brown, then black and wrinkled"
+      ],
+      "ur": [
+        "پتوں پر گہرے کناروں والے گول بھورے دھبے",
+        "دھبوں کے اندر ننھے سیاہ نقطے",
+        "دانے پہلے بھورے، پھر سیاہ اور جھری دار ہو جاتے ہیں"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Guignardia bidwellii",
+        "Warm, wet weather and old infected berries left on the vine"
+      ],
+      "ur": [
+        "پھپھوندی Guignardia bidwellii",
+        "گرم، گیلا موسم اور بیل پر رہ جانے والے پرانے متاثرہ دانے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove infected leaves and all shrivelled berries",
+        "Prune the vine to open it to sun and air",
+        "In areas with yearly outbreaks, use a locally approved fungicide from early growth, following the label",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "متاثرہ پتے اور تمام سکڑے ہوئے دانے ہٹا دیں",
+        "دھوپ اور ہوا کے لیے بیل کی کانٹ چھانٹ کریں",
+        "جہاں ہر سال حملہ ہو وہاں ابتدائی بڑھوتری سے مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Clear fallen berries and leaves every season",
+        "Train vines on a trellis, off the ground",
+        "Water at the base of the vine"
+      ],
+      "ur": [
+        "ہر موسم میں گرے ہوئے دانے اور پتے صاف کریں",
+        "بیلوں کو زمین سے اوپر سہارے پر چڑھائیں",
+        "پانی بیل کی جڑ میں دیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "plantName": {
+      "en": "Grape",
+      "ur": "انگور"
+    },
+    "displayName": {
+      "en": "Esca (black measles)",
+      "ur": "ایسکا (سیاہ خسرہ)"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A long-term trunk disease caused by several wood fungi. There is no complete cure, so managing it early matters.",
+      "ur": "تنے کی ایک دیرینہ بیماری جو لکڑی کی کئی پھپھوندیوں سے ہوتی ہے۔ اس کا مکمل علاج نہیں، اس لیے جلد انتظام ضروری ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Yellow or red \"tiger stripe\" patterns between leaf veins",
+        "Small dark spots on berries",
+        "Sudden wilting of branches in hot weather"
+      ],
+      "ur": [
+        "پتوں کی رگوں کے درمیان پیلی یا سرخ ”شیر جیسی دھاریاں“",
+        "دانوں پر چھوٹے گہرے دھبے",
+        "گرم موسم میں شاخوں کا اچانک مرجھانا"
+      ]
+    },
+    "causes": {
+      "en": [
+        "A group of wood-rotting fungi that enter through pruning wounds",
+        "Older vines and stress from heat or drought"
+      ],
+      "ur": [
+        "لکڑی سڑانے والی پھپھوندیاں جو کانٹ چھانٹ کے زخموں سے داخل ہوتی ہیں",
+        "پرانی بیلیں اور گرمی یا خشکی کا دباؤ"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Mark affected vines so you can track them",
+        "In dry weather, cut back to healthy wood and destroy the removed parts",
+        "Replace vines that are badly affected",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "متاثرہ بیلوں پر نشان لگائیں تاکہ نگرانی ہو سکے",
+        "خشک موسم میں صحت مند لکڑی تک کاٹیں اور کٹے حصے تلف کریں",
+        "بہت زیادہ متاثرہ بیلیں تبدیل کریں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Prune late in the dormant season and in dry weather",
+        "Clean tools between vines and protect large cuts",
+        "Start with healthy, certified plants"
+      ],
+      "ur": [
+        "خوابیدہ موسم کے آخر میں اور خشک دنوں میں کانٹ چھانٹ کریں",
+        "بیلوں کے درمیان اوزار صاف کریں اور بڑے زخموں کو ڈھانپیں",
+        "صحت مند، تصدیق شدہ پودوں سے آغاز کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "plantName": {
+      "en": "Grape",
+      "ur": "انگور"
+    },
+    "displayName": {
+      "en": "Leaf blight (Isariopsis leaf spot)",
+      "ur": "پتوں کا جھلساؤ (آئسریوپسس دھبے)"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A fungal leaf disease that usually appears late in the season and weakens the vine.",
+      "ur": "پتوں کی ایک پھپھوندی کی بیماری جو عموماً موسم کے آخر میں ظاہر ہوتی ہے اور بیل کو کمزور کرتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Irregular dark red to brown patches on leaves",
+        "Patches join and the leaf dries",
+        "Leaves fall early"
+      ],
+      "ur": [
+        "پتوں پر بے ترتیب گہرے سرخ سے بھورے دھبے",
+        "دھبے مل جاتے ہیں اور پتا سوکھ جاتا ہے",
+        "پتے جلد گر جاتے ہیں"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Pseudocercospora vitis",
+        "Warm, humid weather and dense leaves"
+      ],
+      "ur": [
+        "پھپھوندی Pseudocercospora vitis",
+        "گرم، مرطوب موسم اور گھنے پتے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Pick off and destroy affected leaves",
+        "Thin the leaves around the fruit to improve airflow",
+        "If it spreads, use a locally approved fungicide, following the label"
+      ],
+      "ur": [
+        "متاثرہ پتے توڑ کر تلف کریں",
+        "ہوا کے گزر کے لیے پھل کے گرد پتے کم کریں",
+        "اگر پھیلے تو مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Clear fallen leaves after the season",
+        "Avoid wetting leaves when watering",
+        "Prune each year to keep the vine open"
+      ],
+      "ur": [
+        "موسم کے بعد گرے ہوئے پتے صاف کریں",
+        "پانی دیتے وقت پتے گیلے نہ کریں",
+        "بیل کو کھلا رکھنے کے لیے ہر سال کانٹ چھانٹ کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Grape___healthy": {
+    "plantName": {
+      "en": "Grape",
+      "ur": "انگور"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Grapevines need sun, support and a yearly prune.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ انگور کی بیلوں کو دھوپ، سہارا اور سالانہ کانٹ چھانٹ چاہیے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Green leaves without spots, stripes or powder"
+      ],
+      "ur": [
+        "سبز پتے، بغیر دھبوں، دھاریوں یا سفوف کے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Remove leaves around fruit for airflow",
+        "Check the underside of leaves in humid weather"
+      ],
+      "ur": [
+        "ہوا کے لیے پھل کے گرد پتے کم کریں",
+        "مرطوب موسم میں پتوں کی نچلی طرف دیکھیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Grow in full sun on a strong trellis",
+        "Prune hard every winter",
+        "Water deeply but not often once established"
+      ],
+      "ur": [
+        "مضبوط سہارے پر پوری دھوپ میں اگائیں",
+        "ہر سردیوں میں اچھی طرح کانٹ چھانٹ کریں",
+        "جڑ پکڑنے کے بعد گہرا مگر کم بار پانی دیں"
+      ]
+    }
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "plantName": {
+      "en": "Orange",
+      "ur": "مالٹا"
+    },
+    "displayName": {
+      "en": "Citrus greening (Huanglongbing)",
+      "ur": "سٹرس گریننگ (ہوانگ لونگ بنگ)"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A very serious bacterial disease of citrus spread by a tiny insect. There is no cure, so report it early to protect nearby trees.",
+      "ur": "ترشاوہ پھلوں کی ایک بہت سنگین بیکٹیریائی بیماری جو ایک ننھے کیڑے سے پھیلتی ہے۔ اس کا کوئی علاج نہیں، اس لیے قریبی درخت بچانے کے لیے جلد اطلاع دیں۔"
+    },
+    "symptoms": {
+      "en": [
+        "Uneven, blotchy yellow patches that differ on each half of the leaf",
+        "Small, lopsided fruit that stays green and tastes bitter",
+        "Thin branches and slow decline of the tree"
+      ],
+      "ur": [
+        "بے ترتیب پیلے دھبے جو پتے کے دونوں حصوں پر مختلف ہوتے ہیں",
+        "چھوٹا، ٹیڑھا پھل جو سبز رہتا ہے اور کڑوا ہوتا ہے",
+        "شاخوں کا پتلا ہونا اور درخت کا آہستہ آہستہ کمزور ہونا"
+      ]
+    },
+    "causes": {
+      "en": [
+        "Candidatus Liberibacter bacteria",
+        "Asian citrus psyllid insects that carry it from tree to tree",
+        "Infected grafts or nursery plants"
+      ],
+      "ur": [
+        "Candidatus Liberibacter بیکٹیریا",
+        "ایشین سٹرس سلا کیڑا جو اسے ایک درخت سے دوسرے تک لے جاتا ہے",
+        "متاثرہ پیوند یا نرسری کے پودے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Contact your local extension office to confirm it, as it can look like a nutrient shortage",
+        "Remove confirmed infected trees to protect healthy ones",
+        "Control psyllid insects using locally recommended methods",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "تصدیق کے لیے مقامی زرعی دفتر سے رابطہ کریں، کیونکہ یہ غذائی کمی جیسا لگ سکتا ہے",
+        "صحت مند درخت بچانے کے لیے تصدیق شدہ متاثرہ درخت ہٹا دیں",
+        "مقامی طور پر تجویز کردہ طریقوں سے سلا کیڑے کو قابو کریں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Buy only certified disease-free plants",
+        "Check new leaves often for tiny jumping insects",
+        "Do not move citrus plants or cuttings from affected areas"
+      ],
+      "ur": [
+        "صرف تصدیق شدہ بیماری سے پاک پودے خریدیں",
+        "نئے پتوں پر ننھے اچھلنے والے کیڑوں کو بار بار دیکھیں",
+        "متاثرہ علاقوں سے ترشاوہ پودے یا قلمیں منتقل نہ کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Peach___Bacterial_spot": {
+    "plantName": {
+      "en": "Peach",
+      "ur": "آڑو"
+    },
+    "displayName": {
+      "en": "Bacterial spot",
+      "ur": "بیکٹیریائی دھبے"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A bacterial disease that causes small holes in leaves and pitted spots on fruit.",
+      "ur": "ایک بیکٹیریائی بیماری جو پتوں میں چھوٹے سوراخ اور پھل پر گڑھے دار دھبے بناتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Small, dark, angular spots on leaves",
+        "Spots fall out and leave \"shot holes\"",
+        "Pitted or cracked spots on fruit"
+      ],
+      "ur": [
+        "پتوں پر چھوٹے، گہرے، کونے دار دھبے",
+        "دھبے گر جاتے ہیں اور سوراخ رہ جاتے ہیں",
+        "پھل پر گڑھے دار یا پھٹے ہوئے دھبے"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The bacterium Xanthomonas arboricola pv. pruni",
+        "Warm, wet and windy weather",
+        "Weak trees in poor or sandy soil"
+      ],
+      "ur": [
+        "بیکٹیریا Xanthomonas arboricola pv. pruni",
+        "گرم، گیلا اور ہوا دار موسم",
+        "کمزور یا ریتلی مٹی میں کمزور درخت"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Prune out infected twigs in dry weather",
+        "Feed and water evenly to keep the tree strong",
+        "Ask about locally approved copper-based sprays, as peach leaves can be damaged by wrong use"
+      ],
+      "ur": [
+        "خشک موسم میں متاثرہ ٹہنیاں کاٹ دیں",
+        "درخت کو مضبوط رکھنے کے لیے متوازن کھاد اور پانی دیں",
+        "مقامی طور پر منظور شدہ تانبے والے اسپرے کا مشورہ لیں، کیونکہ غلط استعمال سے آڑو کے پتے خراب ہو سکتے ہیں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Choose resistant varieties",
+        "Avoid overhead watering",
+        "Plant windbreaks in exposed places"
+      ],
+      "ur": [
+        "مزاحم اقسام چنیں",
+        "اوپر سے پانی نہ دیں",
+        "کھلی جگہوں پر ہوا روکنے والے درخت لگائیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Peach___healthy": {
+    "plantName": {
+      "en": "Peach",
+      "ur": "آڑو"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Peach trees like sun, drainage and yearly pruning.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ آڑو کے درخت دھوپ، اچھا نکاس اور سالانہ کانٹ چھانٹ پسند کرتے ہیں۔"
+    },
+    "symptoms": {
+      "en": [
+        "Long green leaves, not curled or holed"
+      ],
+      "ur": [
+        "لمبے سبز پتے، نہ مڑے ہوئے نہ سوراخ دار"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Watch for curled red leaves in spring",
+        "Remove old fruit from the tree and ground"
+      ],
+      "ur": [
+        "بہار میں مڑے ہوئے سرخ پتوں پر نظر رکھیں",
+        "درخت اور زمین سے پرانا پھل ہٹائیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Plant in full sun and well-drained soil",
+        "Prune yearly to an open, bowl-like shape",
+        "Thin young fruit so the rest grow larger"
+      ],
+      "ur": [
+        "پوری دھوپ اور اچھے نکاس والی مٹی میں لگائیں",
+        "ہر سال پیالے جیسی کھلی شکل میں کانٹ چھانٹ کریں",
+        "چھوٹے پھل کم کریں تاکہ باقی بڑے ہوں"
+      ]
+    }
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "plantName": {
+      "en": "Bell pepper",
+      "ur": "شملہ مرچ"
+    },
+    "displayName": {
+      "en": "Bacterial spot",
+      "ur": "بیکٹیریائی دھبے"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A bacterial disease that spots leaves and fruit and can make plants lose many leaves.",
+      "ur": "ایک بیکٹیریائی بیماری جو پتوں اور پھل پر دھبے بناتی ہے اور پودے کے بہت سے پتے گرا سکتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Small, water-soaked spots that turn brown",
+        "Yellow leaves that drop early",
+        "Raised, rough spots on fruit"
+      ],
+      "ur": [
+        "چھوٹے پانی بھرے دھبے جو بھورے ہو جاتے ہیں",
+        "پیلے پتے جو جلد گر جاتے ہیں",
+        "پھل پر ابھرے ہوئے کھردرے دھبے"
+      ]
+    },
+    "causes": {
+      "en": [
+        "Xanthomonas bacteria, often carried on seed",
+        "Warm, wet weather and splashing water"
+      ],
+      "ur": [
+        "زینتھومونس بیکٹیریا، جو اکثر بیج کے ساتھ آتا ہے",
+        "گرم، گیلا موسم اور پانی کے چھینٹے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove badly affected plants and leaves",
+        "Do not touch or work with plants while they are wet",
+        "A locally approved copper-based spray can slow the spread, following the label"
+      ],
+      "ur": [
+        "زیادہ متاثرہ پودے اور پتے ہٹا دیں",
+        "گیلے پودوں کو نہ چھوئیں اور نہ ان میں کام کریں",
+        "مقامی طور پر منظور شدہ تانبے والا اسپرے لیبل کے مطابق پھیلاؤ سست کر سکتا ہے"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Use certified disease-free seed",
+        "Rotate away from peppers and tomatoes for two to three years",
+        "Water at the base"
+      ],
+      "ur": [
+        "تصدیق شدہ بیماری سے پاک بیج استعمال کریں",
+        "دو سے تین سال تک اس جگہ مرچ اور ٹماٹر نہ لگائیں",
+        "پانی جڑ میں دیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Pepper,_bell___healthy": {
+    "plantName": {
+      "en": "Bell pepper",
+      "ur": "شملہ مرچ"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Peppers love warmth, sun and even watering.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ شملہ مرچ گرمی، دھوپ اور یکساں پانی پسند کرتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Smooth, firm green leaves"
+      ],
+      "ur": [
+        "ہموار، مضبوط سبز پتے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Mulch to stop soil splashing on leaves",
+        "Look under leaves for small insects"
+      ],
+      "ur": [
+        "ملچ ڈالیں تاکہ مٹی پتوں پر نہ اچھلے",
+        "پتوں کے نیچے چھوٹے کیڑے دیکھیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Give six to eight hours of sun a day",
+        "Keep soil evenly moist, not soaked",
+        "Support plants when fruit becomes heavy"
+      ],
+      "ur": [
+        "روزانہ چھ سے آٹھ گھنٹے دھوپ دیں",
+        "مٹی یکساں نم رکھیں، بہت گیلی نہیں",
+        "پھل بھاری ہونے پر پودوں کو سہارا دیں"
+      ]
+    }
+  },
+  "Potato___Early_blight": {
+    "plantName": {
+      "en": "Potato",
+      "ur": "آلو"
+    },
+    "displayName": {
+      "en": "Early blight",
+      "ur": "اگیتا جھلساؤ"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A common fungal disease that forms dark, ringed spots, usually on older leaves first.",
+      "ur": "ایک عام پھپھوندی کی بیماری جو عموماً پہلے پرانے پتوں پر گہرے، دائرے دار دھبے بناتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Dark brown spots with rings, like a target",
+        "Yellow area around the spots",
+        "Lower leaves dry first"
+      ],
+      "ur": [
+        "نشانے جیسے دائروں والے گہرے بھورے دھبے",
+        "دھبوں کے گرد پیلا حصہ",
+        "نچلے پتے پہلے سوکھتے ہیں"
+      ]
+    },
+    "causes": {
+      "en": [
+        "Alternaria fungi that survive in soil and plant residue",
+        "Warm weather with wet and dry spells",
+        "Plants weakened by age or poor nutrition"
+      ],
+      "ur": [
+        "الٹرنیریا پھپھوندی جو مٹی اور پودوں کی باقیات میں زندہ رہتی ہے",
+        "گرم موسم جس میں گیلے اور خشک وقفے آئیں",
+        "عمر یا غذائی کمی سے کمزور پودے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove affected lower leaves and destroy them",
+        "Feed and water evenly to keep plants strong",
+        "If it keeps moving up the plant, use a locally approved fungicide, following the label"
+      ],
+      "ur": [
+        "متاثرہ نچلے پتے ہٹا کر تلف کریں",
+        "پودے مضبوط رکھنے کے لیے متوازن کھاد اور پانی دیں",
+        "اگر پودے پر اوپر بڑھتا رہے تو مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Rotate crops for two to three years",
+        "Use healthy, certified seed potatoes",
+        "Water in the morning so leaves dry"
+      ],
+      "ur": [
+        "دو سے تین سال فصلوں کا ادل بدل کریں",
+        "صحت مند، تصدیق شدہ بیج آلو استعمال کریں",
+        "صبح پانی دیں تاکہ پتے خشک ہو جائیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Potato___Late_blight": {
+    "plantName": {
+      "en": "Potato",
+      "ur": "آلو"
+    },
+    "displayName": {
+      "en": "Late blight",
+      "ur": "پچھیتا جھلساؤ"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A fast-moving and destructive disease that can ruin a potato field within days in cool, wet weather. Act quickly.",
+      "ur": "تیزی سے پھیلنے والی تباہ کن بیماری جو ٹھنڈے، گیلے موسم میں چند دنوں میں آلو کا کھیت تباہ کر سکتی ہے۔ فوری قدم اٹھائیں۔"
+    },
+    "symptoms": {
+      "en": [
+        "Large, dark, water-soaked patches on leaves",
+        "White, fuzzy growth under leaves in damp conditions",
+        "Brown, firm rot inside tubers"
+      ],
+      "ur": [
+        "پتوں پر بڑے، گہرے، پانی بھرے دھبے",
+        "نم حالات میں پتوں کے نیچے سفید روئیں دار پھپھوندی",
+        "آلو کے اندر بھوری سخت سڑن"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The water mould Phytophthora infestans",
+        "Cool, wet weather",
+        "Infected seed potatoes and leftover plants"
+      ],
+      "ur": [
+        "آبی پھپھوندی Phytophthora infestans",
+        "ٹھنڈا، گیلا موسم",
+        "متاثرہ بیج آلو اور بچے ہوئے پودے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove and destroy infected plants at once. Do not compost them",
+        "Ask for local advice on an approved fungicide to protect healthy plants",
+        "Wait for the tops to die fully before digging, and harvest in dry soil",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "متاثرہ پودے فوراً ہٹا کر تلف کریں۔ ان سے کھاد نہ بنائیں",
+        "صحت مند پودے بچانے کے لیے منظور شدہ پھپھوندی کش دوا کا مقامی مشورہ لیں",
+        "کھدائی سے پہلے اوپری حصہ مکمل سوکھنے دیں اور خشک مٹی میں آلو نکالیں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Plant certified seed and resistant varieties",
+        "Hill soil over the tubers",
+        "Follow local blight warnings"
+      ],
+      "ur": [
+        "تصدیق شدہ بیج اور مزاحم اقسام لگائیں",
+        "آلوؤں پر مٹی چڑھائیں",
+        "جھلساؤ کی مقامی وارننگ پر توجہ دیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Potato___healthy": {
+    "plantName": {
+      "en": "Potato",
+      "ur": "آلو"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Potatoes need loose soil, steady water and hilling.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ آلو کو نرم مٹی، مستقل پانی اور مٹی چڑھانے کی ضرورت ہوتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Full green leaves without dark patches"
+      ],
+      "ur": [
+        "بھرپور سبز پتے بغیر گہرے دھبوں کے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Keep tubers covered so they do not turn green, as green potatoes are not safe to eat",
+        "Change the planting place every year"
+      ],
+      "ur": [
+        "آلو ڈھکے رکھیں تاکہ سبز نہ ہوں، کیونکہ سبز آلو کھانا محفوظ نہیں",
+        "ہر سال کاشت کی جگہ بدلیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Grow in loose, well-drained soil",
+        "Hill soil around stems as plants grow",
+        "Water evenly, especially while tubers form"
+      ],
+      "ur": [
+        "نرم، اچھے نکاس والی مٹی میں اگائیں",
+        "پودے بڑھنے پر تنوں کے گرد مٹی چڑھائیں",
+        "یکساں پانی دیں، خاص طور پر آلو بننے کے دوران"
+      ]
+    }
+  },
+  "Raspberry___healthy": {
+    "plantName": {
+      "en": "Raspberry",
+      "ur": "رس بھری"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Raspberries need sun, support and yearly pruning of old canes.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ رس بھری کو دھوپ، سہارا اور پرانی شاخوں کی سالانہ کٹائی چاہیے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Green leaves with pale undersides and no spots"
+      ],
+      "ur": [
+        "سبز پتے، نچلی طرف ہلکا رنگ اور کوئی دھبہ نہیں"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Keep rows narrow for airflow",
+        "Pick ripe fruit often"
+      ],
+      "ur": [
+        "ہوا کے لیے قطاریں تنگ رکھیں",
+        "پکا ہوا پھل بار بار توڑیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Tie canes to a support",
+        "Cut canes that have finished fruiting to the ground",
+        "Water at the base during fruiting"
+      ],
+      "ur": [
+        "شاخوں کو سہارے سے باندھیں",
+        "پھل دے چکی شاخیں زمین تک کاٹ دیں",
+        "پھل آنے کے دوران جڑ میں پانی دیں"
+      ]
+    }
+  },
+  "Soybean___healthy": {
+    "plantName": {
+      "en": "Soybean",
+      "ur": "سویابین"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Soybeans need warm soil, sun and good weed control.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ سویابین کو گرم مٹی، دھوپ اور جڑی بوٹیوں پر اچھا قابو چاہیے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Three even green leaflets without spots"
+      ],
+      "ur": [
+        "تین یکساں سبز پتیاں بغیر دھبوں کے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Rotate with maize or another cereal",
+        "Scout for leaf-eating insects"
+      ],
+      "ur": [
+        "مکئی یا کسی اور اناج کے ساتھ ادل بدل کریں",
+        "پتے کھانے والے کیڑوں کی نگرانی کریں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Sow in warm, well-drained soil",
+        "Treat seed with the right rhizobium bacteria in new fields",
+        "Keep weeds down in the first weeks",
+        "Water well while pods are filling"
+      ],
+      "ur": [
+        "گرم، اچھے نکاس والی مٹی میں بوئیں",
+        "نئے کھیتوں میں بیج کو مناسب رائزوبیم بیکٹیریا لگائیں",
+        "ابتدائی ہفتوں میں جڑی بوٹیاں کم رکھیں",
+        "پھلیاں بھرنے کے دوران اچھا پانی دیں"
+      ]
+    }
+  },
+  "Squash___Powdery_mildew": {
+    "plantName": {
+      "en": "Squash",
+      "ur": "کدو"
+    },
+    "displayName": {
+      "en": "Powdery mildew",
+      "ur": "سفوفی پھپھوندی"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A very common fungal disease that covers squash leaves with white powder and shortens the harvest.",
+      "ur": "ایک بہت عام پھپھوندی کی بیماری جو کدو کے پتوں کو سفید سفوف سے ڈھانپ دیتی ہے اور پیداوار کا عرصہ کم کر دیتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "White, flour-like spots on leaves and stems",
+        "Leaves turn yellow, then brown and dry",
+        "Fruit may be smaller or sunburned"
+      ],
+      "ur": [
+        "پتوں اور تنوں پر سفید آٹے جیسے دھبے",
+        "پتے پیلے، پھر بھورے اور خشک ہو جاتے ہیں",
+        "پھل چھوٹا رہ سکتا ہے یا دھوپ سے جل سکتا ہے"
+      ]
+    },
+    "causes": {
+      "en": [
+        "Powdery mildew fungi spread by wind",
+        "Warm, dry days with humid nights and crowded plants"
+      ],
+      "ur": [
+        "سفوفی پھپھوندی جو ہوا سے پھیلتی ہے",
+        "گرم خشک دن، مرطوب راتیں اور گھنے پودے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove the worst leaves, but keep enough to shade the fruit",
+        "Start treatment early, when the first spots appear",
+        "Use a sulfur, potassium bicarbonate or other locally approved product, following the label"
+      ],
+      "ur": [
+        "سب سے زیادہ متاثرہ پتے ہٹائیں، مگر پھل کے سائے کے لیے کافی پتے چھوڑیں",
+        "پہلے دھبے نظر آتے ہی علاج شروع کریں",
+        "گندھک، پوٹاشیم بائی کاربونیٹ یا کوئی اور مقامی طور پر منظور شدہ دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Space plants widely in full sun",
+        "Grow resistant varieties",
+        "Avoid too much nitrogen"
+      ],
+      "ur": [
+        "پوری دھوپ میں پودوں کے درمیان زیادہ فاصلہ رکھیں",
+        "مزاحم اقسام اگائیں",
+        "نائٹروجن زیادہ نہ دیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Strawberry___Leaf_scorch": {
+    "plantName": {
+      "en": "Strawberry",
+      "ur": "اسٹرابیری"
+    },
+    "displayName": {
+      "en": "Leaf scorch",
+      "ur": "پتوں کا جھلسنا"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A fungal disease that gives strawberry leaves purple spots and a burnt look.",
+      "ur": "ایک پھپھوندی کی بیماری جو اسٹرابیری کے پتوں پر جامنی دھبے اور جھلسی ہوئی شکل بناتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Small, irregular dark purple spots",
+        "Spots join and leaf edges curl and dry",
+        "Weak plants with fewer berries"
+      ],
+      "ur": [
+        "چھوٹے، بے ترتیب گہرے جامنی دھبے",
+        "دھبے مل جاتے ہیں اور پتے کے کنارے مڑ کر سوکھ جاتے ہیں",
+        "کمزور پودے اور کم پھل"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Diplocarpon earlianum",
+        "Long wet periods and crowded beds"
+      ],
+      "ur": [
+        "پھپھوندی Diplocarpon earlianum",
+        "دیر تک گیلا پن اور گھنی کیاریاں"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove and destroy scorched leaves",
+        "Thin the bed so leaves dry faster",
+        "If it returns each year, use a locally approved fungicide, following the label"
+      ],
+      "ur": [
+        "جھلسے ہوئے پتے ہٹا کر تلف کریں",
+        "کیاری چھدری کریں تاکہ پتے جلد خشک ہوں",
+        "اگر ہر سال آئے تو مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Use drip watering instead of sprinklers",
+        "Remove old leaves after harvest",
+        "Replace beds every three to four years"
+      ],
+      "ur": [
+        "فوارے کے بجائے قطرہ قطرہ آبپاشی کریں",
+        "فصل کے بعد پرانے پتے ہٹائیں",
+        "ہر تین سے چار سال بعد کیاریاں نئی کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Strawberry___healthy": {
+    "plantName": {
+      "en": "Strawberry",
+      "ur": "اسٹرابیری"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Strawberries like sun, mulch and regular picking.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ اسٹرابیری دھوپ، ملچ اور باقاعدہ چنائی پسند کرتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Bright green leaves with clean edges"
+      ],
+      "ur": [
+        "چمکدار سبز پتے اور صاف کنارے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Pick ripe fruit every few days",
+        "Renew plants every few years"
+      ],
+      "ur": [
+        "ہر چند دن بعد پکا پھل چنیں",
+        "چند سال بعد پودے نئے لگائیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Plant with the crown level with the soil",
+        "Mulch with straw to keep fruit clean",
+        "Water in the morning at the base",
+        "Cut extra runners so plants stay strong"
+      ],
+      "ur": [
+        "پودے کا تاج مٹی کی سطح کے برابر رکھیں",
+        "پھل صاف رکھنے کے لیے بھوسے کا ملچ ڈالیں",
+        "صبح کے وقت جڑ میں پانی دیں",
+        "فالتو بیلیں کاٹیں تاکہ پودے مضبوط رہیں"
+      ]
+    }
+  },
+  "Tomato___Bacterial_spot": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Bacterial spot",
+      "ur": "بیکٹیریائی دھبے"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A bacterial disease that forms many small dark spots on tomato leaves and fruit.",
+      "ur": "ایک بیکٹیریائی بیماری جو ٹماٹر کے پتوں اور پھل پر بہت سے چھوٹے گہرے دھبے بناتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Small, dark, greasy-looking leaf spots",
+        "Spots may have yellow edges",
+        "Small, rough, scab-like spots on fruit"
+      ],
+      "ur": [
+        "پتوں پر چھوٹے، گہرے، چکنے لگنے والے دھبے",
+        "دھبوں کے کنارے پیلے ہو سکتے ہیں",
+        "پھل پر چھوٹے، کھردرے، کھرنڈ جیسے دھبے"
+      ]
+    },
+    "causes": {
+      "en": [
+        "Xanthomonas bacteria from seed, seedlings or old plants",
+        "Warm, wet weather and splashing water"
+      ],
+      "ur": [
+        "بیج، پنیری یا پرانے پودوں سے آنے والا زینتھومونس بیکٹیریا",
+        "گرم، گیلا موسم اور پانی کے چھینٹے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove infected leaves and very sick plants",
+        "Stay out of the plants while they are wet",
+        "A locally approved copper-based spray can slow the spread, following the label"
+      ],
+      "ur": [
+        "متاثرہ پتے اور بہت بیمار پودے ہٹا دیں",
+        "جب پودے گیلے ہوں تو ان میں کام نہ کریں",
+        "مقامی طور پر منظور شدہ تانبے والا اسپرے لیبل کے مطابق پھیلاؤ سست کر سکتا ہے"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Start with certified seed or healthy seedlings",
+        "Rotate away from tomato and pepper",
+        "Clean stakes and tools every season"
+      ],
+      "ur": [
+        "تصدیق شدہ بیج یا صحت مند پنیری سے آغاز کریں",
+        "اس جگہ ٹماٹر اور مرچ بار بار نہ لگائیں",
+        "ہر موسم میں سہارے اور اوزار صاف کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Tomato___Early_blight": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Early blight",
+      "ur": "اگیتا جھلساؤ"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A common fungal disease that starts on older leaves and moves up the plant. Early action usually controls it.",
+      "ur": "ایک عام پھپھوندی کی بیماری جو پرانے پتوں سے شروع ہو کر اوپر جاتی ہے۔ جلد توجہ دینے سے عموماً قابو میں آ جاتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Brown spots with rings, like a target",
+        "Yellowing around the spots",
+        "Lower leaves dry and fall first",
+        "Dark, sunken patches near the fruit stem"
+      ],
+      "ur": [
+        "نشانے جیسے دائروں والے بھورے دھبے",
+        "دھبوں کے گرد پیلاہٹ",
+        "نچلے پتے پہلے سوکھ کر گرتے ہیں",
+        "پھل کی ڈنڈی کے پاس گہرے، دھنسے ہوئے دھبے"
+      ]
+    },
+    "causes": {
+      "en": [
+        "Alternaria fungi in soil and old plant parts",
+        "Warm, humid weather and wet leaves"
+      ],
+      "ur": [
+        "مٹی اور پودوں کے پرانے حصوں میں موجود الٹرنیریا پھپھوندی",
+        "گرم، مرطوب موسم اور گیلے پتے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove affected lower leaves and destroy them",
+        "Mulch the soil so spores do not splash up",
+        "If it keeps spreading, use a locally approved fungicide, following the label"
+      ],
+      "ur": [
+        "متاثرہ نچلے پتے ہٹا کر تلف کریں",
+        "مٹی پر ملچ ڈالیں تاکہ جراثیم اوپر نہ اچھلیں",
+        "اگر پھیلاؤ جاری رہے تو مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Stake plants and keep space between them",
+        "Water at the base in the morning",
+        "Do not plant tomatoes in the same place each year"
+      ],
+      "ur": [
+        "پودوں کو سہارا دیں اور درمیان میں فاصلہ رکھیں",
+        "صبح کے وقت جڑ میں پانی دیں",
+        "ہر سال ایک ہی جگہ ٹماٹر نہ لگائیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Tomato___Late_blight": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Late blight",
+      "ur": "پچھیتا جھلساؤ"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A fast-spreading disease that can kill tomato plants within days in cool, wet weather. Act at once.",
+      "ur": "تیزی سے پھیلنے والی بیماری جو ٹھنڈے، گیلے موسم میں چند دنوں میں ٹماٹر کے پودے مار سکتی ہے۔ فوراً قدم اٹھائیں۔"
+    },
+    "symptoms": {
+      "en": [
+        "Large, dark, greasy patches on leaves",
+        "White, fuzzy growth under leaves",
+        "Brown, firm patches on stems and fruit"
+      ],
+      "ur": [
+        "پتوں پر بڑے، گہرے، چکنے دھبے",
+        "پتوں کے نیچے سفید روئیں دار پھپھوندی",
+        "تنوں اور پھل پر بھورے سخت دھبے"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The water mould Phytophthora infestans",
+        "Cool, wet weather, with spores carried by wind",
+        "Nearby infected potato or tomato plants"
+      ],
+      "ur": [
+        "آبی پھپھوندی Phytophthora infestans",
+        "ٹھنڈا، گیلا موسم، جس میں جراثیم ہوا سے پھیلتے ہیں",
+        "قریب آلو یا ٹماٹر کے متاثرہ پودے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Pull out infected plants, bag them and destroy them",
+        "Do not compost infected plants",
+        "Ask for local advice on an approved fungicide to protect healthy plants",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "متاثرہ پودے اکھاڑیں، تھیلے میں بند کریں اور تلف کریں",
+        "متاثرہ پودوں سے کھاد نہ بنائیں",
+        "صحت مند پودے بچانے کے لیے منظور شدہ پھپھوندی کش دوا کا مقامی مشورہ لیں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Grow resistant varieties",
+        "Keep leaves dry and plants well spaced",
+        "Remove leftover potato and tomato plants"
+      ],
+      "ur": [
+        "مزاحم اقسام اگائیں",
+        "پتے خشک رکھیں اور پودوں میں مناسب فاصلہ رکھیں",
+        "آلو اور ٹماٹر کے بچے ہوئے پودے ہٹا دیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Tomato___Leaf_Mold": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Leaf mold",
+      "ur": "پتوں کی پھپھوندی"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A fungal disease most common in greenhouses and tunnels with humid, still air.",
+      "ur": "ایک پھپھوندی کی بیماری جو زیادہ تر گرین ہاؤس اور ٹنل میں نمی اور بند ہوا میں ہوتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Pale yellow patches on top of leaves",
+        "Olive-green, velvety mould underneath",
+        "Leaves curl, dry and fall"
+      ],
+      "ur": [
+        "پتوں کے اوپر ہلکے پیلے دھبے",
+        "نیچے زیتونی سبز مخملی پھپھوندی",
+        "پتے مڑتے، سوکھتے اور گر جاتے ہیں"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Passalora fulva",
+        "High humidity and poor airflow"
+      ],
+      "ur": [
+        "پھپھوندی Passalora fulva",
+        "زیادہ نمی اور ہوا کا کم گزر"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Open vents and improve airflow",
+        "Remove infected leaves carefully",
+        "If it continues, use a locally approved fungicide, following the label"
+      ],
+      "ur": [
+        "ہوا کے راستے کھولیں اور گزر بہتر کریں",
+        "متاثرہ پتے احتیاط سے ہٹائیں",
+        "اگر جاری رہے تو مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Keep humidity low and plants well spaced",
+        "Grow resistant varieties indoors",
+        "Clean the greenhouse after each crop"
+      ],
+      "ur": [
+        "نمی کم رکھیں اور پودوں میں فاصلہ رکھیں",
+        "گرین ہاؤس میں مزاحم اقسام اگائیں",
+        "ہر فصل کے بعد گرین ہاؤس صاف کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Septoria leaf spot",
+      "ur": "سیپٹوریا پتوں کے دھبے"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A fungal disease that makes many small round spots on lower leaves and can strip the plant.",
+      "ur": "ایک پھپھوندی کی بیماری جو نچلے پتوں پر بہت سے چھوٹے گول دھبے بناتی ہے اور پودے کو پتوں سے خالی کر سکتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Many small round spots with grey centres and dark edges",
+        "Tiny black dots inside the spots",
+        "Lower leaves turn yellow and fall"
+      ],
+      "ur": [
+        "سرمئی مرکز اور گہرے کناروں والے بہت سے چھوٹے گول دھبے",
+        "دھبوں کے اندر ننھے سیاہ نقطے",
+        "نچلے پتے پیلے ہو کر گر جاتے ہیں"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Septoria lycopersici",
+        "Wet leaves and splashing soil"
+      ],
+      "ur": [
+        "پھپھوندی Septoria lycopersici",
+        "گیلے پتے اور مٹی کے چھینٹے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove spotted lower leaves",
+        "Mulch the soil and water only at the base",
+        "If it keeps spreading, use a locally approved fungicide, following the label"
+      ],
+      "ur": [
+        "دھبوں والے نچلے پتے ہٹا دیں",
+        "مٹی پر ملچ ڈالیں اور صرف جڑ میں پانی دیں",
+        "اگر پھیلاؤ جاری رہے تو مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Clear old tomato plants after harvest",
+        "Rotate crops for two to three years",
+        "Control weeds around the plants"
+      ],
+      "ur": [
+        "فصل کے بعد ٹماٹر کے پرانے پودے صاف کریں",
+        "دو سے تین سال فصلوں کا ادل بدل کریں",
+        "پودوں کے گرد جڑی بوٹیاں قابو میں رکھیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Two-spotted spider mites",
+      "ur": "دو دھبوں والی مکڑی نما جوئیں"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "Tiny pests, not a disease. They suck sap from under the leaves and multiply quickly in hot, dry weather.",
+      "ur": "یہ بیماری نہیں بلکہ ننھے کیڑے ہیں۔ یہ پتوں کے نیچے سے رس چوستے ہیں اور گرم، خشک موسم میں تیزی سے بڑھتے ہیں۔"
+    },
+    "symptoms": {
+      "en": [
+        "Fine pale dots all over the leaf",
+        "Thin webbing under leaves and between stems",
+        "Leaves turn bronze, dry and fall"
+      ],
+      "ur": [
+        "پورے پتے پر باریک ہلکے نقطے",
+        "پتوں کے نیچے اور تنوں کے درمیان باریک جالا",
+        "پتے کانسی رنگ کے ہو کر سوکھتے اور گر جاتے ہیں"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The mite Tetranychus urticae",
+        "Hot, dry, dusty conditions",
+        "Broad insecticides that kill the mites' natural enemies"
+      ],
+      "ur": [
+        "جوں Tetranychus urticae",
+        "گرم، خشک، گرد آلود حالات",
+        "عام کیڑے مار ادویات جو جوؤں کے قدرتی دشمن مار دیتی ہیں"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Spray the underside of leaves with a strong stream of water",
+        "Remove badly affected leaves",
+        "Use insecticidal soap or plant-based oil made for plants, following the label"
+      ],
+      "ur": [
+        "پتوں کی نچلی طرف پانی کی تیز دھار ماریں",
+        "زیادہ متاثرہ پتے ہٹا دیں",
+        "پودوں کے لیے بنا کیڑے مار صابن یا نباتاتی تیل لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Keep plants well watered in hot weather",
+        "Protect helpful insects such as ladybirds",
+        "Check under leaves every week"
+      ],
+      "ur": [
+        "گرم موسم میں پودوں کو مناسب پانی دیں",
+        "لیڈی برڈ جیسے مفید کیڑوں کی حفاظت کریں",
+        "ہر ہفتے پتوں کے نیچے دیکھیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Tomato___Target_Spot": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Target spot",
+      "ur": "ٹارگٹ دھبے"
+    },
+    "severity": "moderate",
+    "overview": {
+      "en": "A fungal disease of warm, humid areas that spots leaves, stems and fruit.",
+      "ur": "گرم، مرطوب علاقوں کی ایک پھپھوندی کی بیماری جو پتوں، تنوں اور پھل پر دھبے بناتی ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Brown spots with light centres and faint rings",
+        "Inner and lower leaves are affected first",
+        "Small, sunken spots on fruit"
+      ],
+      "ur": [
+        "ہلکے مرکز اور مدھم دائروں والے بھورے دھبے",
+        "اندرونی اور نچلے پتے پہلے متاثر ہوتے ہیں",
+        "پھل پر چھوٹے دھنسے ہوئے دھبے"
+      ]
+    },
+    "causes": {
+      "en": [
+        "The fungus Corynespora cassiicola",
+        "Warm, humid weather and dense growth"
+      ],
+      "ur": [
+        "پھپھوندی Corynespora cassiicola",
+        "گرم، مرطوب موسم اور گھنی بڑھوتری"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove affected leaves and thin dense growth",
+        "Water at the base and early in the day",
+        "If it spreads, use a locally approved fungicide, following the label"
+      ],
+      "ur": [
+        "متاثرہ پتے ہٹائیں اور گھنی بڑھوتری کم کریں",
+        "دن کے شروع میں جڑ میں پانی دیں",
+        "اگر پھیلے تو مقامی طور پر منظور شدہ پھپھوندی کش دوا لیبل کے مطابق استعمال کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Space and stake plants",
+        "Remove old plants after harvest",
+        "Rotate crops"
+      ],
+      "ur": [
+        "پودوں میں فاصلہ رکھیں اور سہارا دیں",
+        "فصل کے بعد پرانے پودے ہٹا دیں",
+        "فصلوں کا ادل بدل کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Yellow leaf curl virus",
+      "ur": "پیلے پتے مڑنے کا وائرس"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A viral disease spread by whiteflies. Infected plants cannot be cured, so controlling whiteflies is key.",
+      "ur": "سفید مکھی سے پھیلنے والی وائرس کی بیماری۔ متاثرہ پودے ٹھیک نہیں ہو سکتے، اس لیے سفید مکھی پر قابو ضروری ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Leaves curl upward with yellow edges",
+        "Plants stay short and bushy",
+        "Flowers drop and little fruit forms"
+      ],
+      "ur": [
+        "پتے اوپر کی طرف مڑتے ہیں اور کنارے پیلے ہو جاتے ہیں",
+        "پودے چھوٹے اور جھاڑی نما رہ جاتے ہیں",
+        "پھول گر جاتے ہیں اور پھل بہت کم بنتا ہے"
+      ]
+    },
+    "causes": {
+      "en": [
+        "Tomato yellow leaf curl virus",
+        "Whiteflies that carry it between plants"
+      ],
+      "ur": [
+        "ٹماٹر کے پیلے پتے مڑنے کا وائرس",
+        "سفید مکھی جو اسے پودوں کے درمیان پھیلاتی ہے"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove and bag infected plants early",
+        "Use yellow sticky traps to find and reduce whiteflies",
+        "Ask about locally approved whitefly control",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "متاثرہ پودے جلد نکال کر تھیلے میں بند کریں",
+        "سفید مکھی دیکھنے اور کم کرنے کے لیے پیلے چپکنے والے پھندے لگائیں",
+        "سفید مکھی کے مقامی طور پر منظور شدہ کنٹرول کا مشورہ لیں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Use resistant varieties",
+        "Cover seedlings with fine insect netting",
+        "Remove weeds that shelter whiteflies"
+      ],
+      "ur": [
+        "مزاحم اقسام استعمال کریں",
+        "پنیری کو باریک کیڑا جال سے ڈھانپیں",
+        "سفید مکھی کو پناہ دینے والی جڑی بوٹیاں ہٹائیں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Tomato mosaic virus",
+      "ur": "ٹماٹر موزیک وائرس"
+    },
+    "severity": "high",
+    "overview": {
+      "en": "A very contagious virus spread by hands, tools and seed. There is no cure, so hygiene is the best defence.",
+      "ur": "ہاتھوں، اوزاروں اور بیج سے پھیلنے والا بہت متعدی وائرس۔ اس کا علاج نہیں، اس لیے صفائی بہترین بچاؤ ہے۔"
+    },
+    "symptoms": {
+      "en": [
+        "Light and dark green mottled pattern on leaves",
+        "Narrow, twisted or fern-like leaves",
+        "Uneven ripening or brown marks in fruit"
+      ],
+      "ur": [
+        "پتوں پر ہلکے اور گہرے سبز رنگ کے ملے جلے دھبے",
+        "تنگ، مڑے ہوئے یا فرن جیسے پتے",
+        "پھل کا بے ترتیب پکنا یا اندر بھورے نشان"
+      ]
+    },
+    "causes": {
+      "en": [
+        "Tomato mosaic virus",
+        "Contaminated hands, tools, seed and plant residue"
+      ],
+      "ur": [
+        "ٹماٹر موزیک وائرس",
+        "آلودہ ہاتھ، اوزار، بیج اور پودوں کی باقیات"
+      ]
+    },
+    "treatment": {
+      "en": [
+        "Remove infected plants and destroy them",
+        "Wash hands and clean tools after touching sick plants",
+        "Do not save seed from infected plants",
+        "This can be severe. Contact your local agricultural extension officer for advice"
+      ],
+      "ur": [
+        "متاثرہ پودے ہٹا کر تلف کریں",
+        "بیمار پودے چھونے کے بعد ہاتھ دھوئیں اور اوزار صاف کریں",
+        "متاثرہ پودوں سے بیج نہ رکھیں",
+        "یہ شدید ہو سکتی ہے۔ مشورے کے لیے اپنے مقامی زرعی توسیعی افسر سے رابطہ کریں"
+      ]
+    },
+    "prevention": {
+      "en": [
+        "Use resistant varieties and certified seed",
+        "Do not use tobacco near plants",
+        "Work with healthy plants first"
+      ],
+      "ur": [
+        "مزاحم اقسام اور تصدیق شدہ بیج استعمال کریں",
+        "پودوں کے قریب تمباکو استعمال نہ کریں",
+        "پہلے صحت مند پودوں میں کام کریں"
+      ]
+    },
+    "careTips": {
+      "en": [],
+      "ur": []
+    }
+  },
+  "Tomato___healthy": {
+    "plantName": {
+      "en": "Tomato",
+      "ur": "ٹماٹر"
+    },
+    "displayName": {
+      "en": "Healthy",
+      "ur": "صحت مند"
+    },
+    "severity": "none",
+    "overview": {
+      "en": "The leaf looks healthy. Tomatoes do best with sun, support and even watering.",
+      "ur": "پتا صحت مند لگ رہا ہے۔ ٹماٹر دھوپ، سہارے اور یکساں پانی سے بہترین رہتے ہیں۔"
+    },
+    "symptoms": {
+      "en": [
+        "Green, open leaves without spots or curling"
+      ],
+      "ur": [
+        "سبز، کھلے پتے بغیر دھبوں یا مڑنے کے"
+      ]
+    },
+    "causes": {
+      "en": [],
+      "ur": []
+    },
+    "treatment": {
+      "en": [],
+      "ur": []
+    },
+    "prevention": {
+      "en": [
+        "Mulch to keep moisture even",
+        "Check leaves twice a week in warm weather"
+      ],
+      "ur": [
+        "نمی یکساں رکھنے کے لیے ملچ ڈالیں",
+        "گرم موسم میں ہفتے میں دو بار پتے دیکھیں"
+      ]
+    },
+    "careTips": {
+      "en": [
+        "Give six to eight hours of sun a day",
+        "Water deeply at the base, on a regular schedule",
+        "Stake or cage plants early",
+        "Remove the lowest leaves so they do not touch the soil"
+      ],
+      "ur": [
+        "روزانہ چھ سے آٹھ گھنٹے دھوپ دیں",
+        "باقاعدگی سے جڑ میں گہرا پانی دیں",
+        "پودوں کو جلد سہارا دیں",
+        "سب سے نچلے پتے ہٹائیں تاکہ مٹی کو نہ چھوئیں"
+      ]
+    }
+  }
+}
