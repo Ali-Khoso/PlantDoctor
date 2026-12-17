@@ -6,8 +6,7 @@ struct PlantDoctorApp: App {
 
     var body: some Scene {
         WindowGroup {
-            RootView()
-                .environment(dependencies)
+            RootView(dependencies: dependencies)
         }
     }
 }

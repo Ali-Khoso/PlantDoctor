@@ -8,6 +8,9 @@ enum Theme {
     static let severe = dynamic(light: 0xB3261E, dark: 0xFF8A80)
     static let unsure = dynamic(light: 0x55605A, dark: 0xB4C0B9)
 
+    /// Filled buttons keep white text readable in both modes.
+    static let buttonFill = dynamic(light: 0x127A46, dark: 0x1B7F46)
+
     static let launchBackground = dynamic(light: 0xEAF6E6, dark: 0x0B1711)
     static let glowTop = dynamic(light: 0xBFE8A8, dark: 0x1D4A33)
     static let glowBottom = dynamic(light: 0xA9DFC6, dark: 0x123B35)

@@ -5,6 +5,8 @@ import SwiftData
 @MainActor @Observable
 final class AppDependencies {
     let repository: any DiseaseRepository
+    let classifier: any PlantClassifier
+    let scan: ScanViewModel
     /// `nil` only if SwiftData cannot even open an in-memory store.
     let container: ModelContainer?
     /// A problem found while starting, shown once by `RootView`.
@@ -17,6 +19,8 @@ final class AppDependencies {
             repository = EmptyDiseaseRepository()
             startupError = .dataUnavailable
         }
+        classifier = ClassifierFactory.make(labels: repository.labels)
+        scan = ScanViewModel(classifier: classifier)
 
         if let container = Self.makeContainer(inMemory: inMemory) {
             self.container = container
