@@ -74,28 +74,31 @@ private struct HistoryRow: View {
     let record: ScanRecord
     let repository: any DiseaseRepository
     @Environment(\.appLanguage) private var language
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     var body: some View {
         let status = ScanStatus(top: record.topPrediction)
-        HStack(spacing: 14) {
+        // Side by side normally, stacked when the text is very large.
+        let row = typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading, spacing: 8)) : AnyLayout(HStackLayout(spacing: 14))
+        let caption = typeSize.isAccessibilitySize ? AnyLayout(VStackLayout(alignment: .leading)) : AnyLayout(HStackLayout(spacing: 8))
+        row {
             RecordThumbnail(record: record)
             VStack(alignment: .leading, spacing: 3) {
-                Label {
+                HStack(alignment: .firstTextBaseline, spacing: 6) {
+                    Image(systemName: status.symbol).font(.subheadline).foregroundStyle(status.color).accessibilityHidden(true)
                     if status == .unsure {
                         Text("Not sure")
                     } else {
                         Text(verbatim: repository.conditionName(for: record.topLabel, in: language))
                     }
-                } icon: {
-                    Image(systemName: status.symbol).foregroundStyle(status.color)
                 }
                 .font(.headline)
                 if status != .unsure {
                     Text(verbatim: repository.plantName(for: record.topLabel, in: language)).font(.subheadline)
                 }
-                HStack(spacing: 6) {
+                caption {
                     Text(record.date, format: .dateTime.day().month().year().hour().minute())
-                    Text(verbatim: "·").accessibilityHidden(true)
+                        .fixedSize(horizontal: false, vertical: true)
                     ConfidenceText(value: record.topConfidence)
                 }
                 .font(.footnote)

@@ -36,7 +36,7 @@ struct StatusChip: View {
             .foregroundStyle(status.color)
             .padding(.horizontal, 12)
             .padding(.vertical, 7)
-            .background(status.color.opacity(0.14), in: Capsule())
+            .background(status.color.opacity(0.14), in: RoundedRectangle(cornerRadius: 18, style: .continuous))
     }
 }
 
@@ -46,7 +46,8 @@ struct DemoBadge: View {
             .font(.footnote.weight(.semibold))
             .padding(.horizontal, 12)
             .padding(.vertical, 8)
-            .glassControl()
+            .glassControl(in: RoundedRectangle(cornerRadius: 20, style: .continuous))
+            .dynamicTypeSize(...DynamicTypeSize.accessibility1) // it floats over the photo, so it must stay small
     }
 }
 

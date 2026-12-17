@@ -71,7 +71,7 @@ struct CameraView: View {
             Spacer()
             Button { model.isFlashOn.toggle() } label: {
                 Image(systemName: model.isFlashOn ? "bolt.fill" : "bolt.slash.fill")
-                    .font(.title3)
+                    .font(.system(size: 20))
                     .foregroundStyle(model.isFlashOn ? .yellow : .white)
                     .frame(width: 56, height: 56)
                     .glassControl(in: Circle(), interactive: true)
@@ -87,7 +87,7 @@ struct CameraView: View {
     private var closeButton: some View {
         Button { dismiss() } label: {
             Image(systemName: "xmark")
-                .font(.headline)
+                .font(.system(size: 17, weight: .semibold)) // fixed, because the round button does not grow
                 .foregroundStyle(.white)
                 .frame(width: 48, height: 48)
                 .glassControl(in: Circle(), interactive: true)
@@ -130,6 +130,7 @@ private struct FramingGuide: View {
                         .padding(.horizontal, 16)
                         .padding(.vertical, 10)
                         .glassControl()
+                        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
                         .offset(y: -28)
                 }
         }

@@ -55,10 +55,11 @@ struct ResultView: View {
                         .foregroundStyle(.secondary)
                 }
                 VStack(spacing: 6) {
-                    HStack {
-                        Text("Confidence").foregroundStyle(.secondary)
-                        Spacer()
-                        ConfidenceText(value: top.confidence).fontWeight(.semibold)
+                    // Falls back to two lines when very large text does not fit on one.
+                    ViewThatFits(in: .horizontal) {
+                        HStack { confidenceLabel; Spacer(); confidenceValue(top) }
+                        VStack(alignment: .leading) { confidenceLabel; confidenceValue(top) }
+                            .frame(maxWidth: .infinity, alignment: .leading)
                     }
                     .font(.subheadline)
                     ConfidenceBar(value: top.confidence, color: result.status.color)
@@ -67,6 +68,14 @@ struct ResultView: View {
             }
         }
         .glassCard()
+    }
+
+    private var confidenceLabel: some View {
+        Text("Confidence").foregroundStyle(.secondary).lineLimit(1)
+    }
+
+    private func confidenceValue(_ prediction: Prediction) -> some View {
+        ConfidenceText(value: prediction.confidence).fontWeight(.semibold)
     }
 
     private var retakeAdvice: some View {
