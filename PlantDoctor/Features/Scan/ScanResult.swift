@@ -15,8 +15,3 @@ struct ScanResult: Identifiable, Hashable, Sendable {
     static func == (lhs: ScanResult, rhs: ScanResult) -> Bool { lhs.id == rhs.id }
     func hash(into hasher: inout Hasher) { hasher.combine(id) }
 }
-
-enum ScanRoute: Hashable {
-    case preview
-    case result(ScanResult)
-}

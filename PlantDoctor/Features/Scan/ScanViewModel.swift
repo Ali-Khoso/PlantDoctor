@@ -5,17 +5,26 @@ import UIKit
 /// Drives the flow: pick or take a photo, preview it, analyze it, show the result.
 @MainActor @Observable
 final class ScanViewModel {
-    var path: [ScanRoute] = []
+    var path: [AppRoute] = []
     var error: PlantDoctorError?
     private(set) var photo: UIImage?
     private(set) var isLoadingPhoto = false
     private(set) var isAnalyzing = false
+    private(set) var savedIDs: Set<UUID> = []
 
     let classifier: any PlantClassifier
+    private let store: (any ScanStore)?
+    private let savesAutomatically: () -> Bool
     private let log = Logger(subsystem: "PlantDoctor", category: "Scan")
 
-    init(classifier: any PlantClassifier) {
+    init(
+        classifier: any PlantClassifier,
+        store: (any ScanStore)?,
+        savesAutomatically: @escaping () -> Bool = { AppSettings.savesScans }
+    ) {
         self.classifier = classifier
+        self.store = store
+        self.savesAutomatically = savesAutomatically
     }
 
     /// Shrinks the photo in the background, then opens the preview.
@@ -48,8 +57,20 @@ final class ScanViewModel {
             )
             path.append(.result(result))
             Haptics.result(result.status)
+            if savesAutomatically() { await save(result) }
         } catch {
             self.error = error as? PlantDoctorError ?? .analysisFailed
+        }
+    }
+
+    func save(_ result: ScanResult) async {
+        guard let store, !savedIDs.contains(result.id) else { return }
+        savedIDs.insert(result.id) // set first, so a double tap cannot save twice
+        do {
+            try await store.save(result)
+        } catch {
+            savedIDs.remove(result.id)
+            self.error = .saveFailed
         }
     }
 

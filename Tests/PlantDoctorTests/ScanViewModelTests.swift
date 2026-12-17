@@ -18,7 +18,7 @@ struct ScanViewModelTests {
     }
 
     @Test func pickAnalyzeAndScanAgain() async throws {
-        let model = ScanViewModel(classifier: StubClassifier(result: .success([Prediction(rawLabel: "Apple___healthy", confidence: 0.9)])))
+        let model = ScanViewModel(classifier: StubClassifier(result: .success([Prediction(rawLabel: "Apple___healthy", confidence: 0.9)])), store: nil)
         await model.usePhoto(try sampleData())
         #expect(model.path == [.preview])
 
@@ -32,14 +32,14 @@ struct ScanViewModelTests {
     }
 
     @Test func unreadablePhotoShowsAnError() async {
-        let model = ScanViewModel(classifier: StubClassifier(result: .success([])))
+        let model = ScanViewModel(classifier: StubClassifier(result: .success([])), store: nil)
         await model.usePhoto(Data([1, 2, 3]))
         #expect(model.error == .imageUnreadable)
         #expect(model.path.isEmpty)
     }
 
     @Test func failedAnalysisStaysOnThePreview() async throws {
-        let model = ScanViewModel(classifier: StubClassifier(result: .failure(.analysisFailed)))
+        let model = ScanViewModel(classifier: StubClassifier(result: .failure(.analysisFailed)), store: nil)
         await model.usePhoto(try sampleData())
         await model.analyze()
         #expect(model.error == .analysisFailed)

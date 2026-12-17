@@ -3,7 +3,7 @@ import SwiftUI
 struct ResultView: View {
     let result: ScanResult
     /// `nil` when the scan was opened from history.
-    var onScanAgain: (() -> Void)?
+    var scan: ScanViewModel?
 
     @Environment(AppDependencies.self) private var dependencies
     @Environment(\.appLanguage) private var language
@@ -89,20 +89,39 @@ struct ResultView: View {
         VStack(alignment: .leading, spacing: 14) {
             Text(result.status == .unsure ? "Possible matches" : "Other possibilities").font(.headline)
             ForEach(otherPredictions) { prediction in
-                PredictionRow(prediction: prediction, repository: repository)
+                NavigationLink(value: AppRoute.details(label: prediction.rawLabel)) {
+                    PredictionRow(prediction: prediction, repository: repository)
+                }
+                .buttonStyle(.plain)
             }
         }
         .glassCard()
     }
 
-    @ViewBuilder
     private var actions: some View {
-        if let onScanAgain {
-            Button(action: onScanAgain) {
-                Label("Scan Again", systemImage: "arrow.counterclockwise").font(.headline).frame(maxWidth: .infinity, minHeight: 34)
+        VStack(spacing: 12) {
+            if result.status != .unsure, let top = result.top {
+                NavigationLink(value: AppRoute.details(label: top.rawLabel)) {
+                    Label("View Details", systemImage: "doc.text.magnifyingglass").font(.headline).frame(maxWidth: .infinity, minHeight: 34)
+                }
+                .primaryButton()
+                .accessibilityIdentifier("viewDetails")
             }
-            .secondaryButton()
-            .accessibilityIdentifier("scanAgain")
+            if let scan {
+                let isSaved = scan.savedIDs.contains(result.id)
+                Button { Task { await scan.save(result) } } label: {
+                    Label(isSaved ? "Saved to History" : "Save to History", systemImage: isSaved ? "checkmark" : "square.and.arrow.down")
+                        .font(.headline).frame(maxWidth: .infinity, minHeight: 34)
+                }
+                .secondaryButton()
+                .disabled(isSaved)
+
+                Button { scan.scanAgain() } label: {
+                    Label("Scan Again", systemImage: "arrow.counterclockwise").font(.headline).frame(maxWidth: .infinity, minHeight: 34)
+                }
+                .secondaryButton()
+                .accessibilityIdentifier("scanAgain")
+            }
         }
     }
 
@@ -129,7 +148,9 @@ struct PredictionRow: View {
             }
             Spacer(minLength: 8)
             ConfidenceText(value: prediction.confidence).font(.subheadline).foregroundStyle(.secondary)
+            Image(systemName: "chevron.forward").font(.caption.weight(.semibold)).foregroundStyle(.tertiary)
         }
+        .contentShape(Rectangle())
         .accessibilityElement(children: .combine)
     }
 }

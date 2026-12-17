@@ -20,12 +20,7 @@ struct ScanHomeView: View {
             }
             .appBackground()
             .navigationTitle(Text("Plant Doctor"))
-            .navigationDestination(for: ScanRoute.self) { route in
-                switch route {
-                case .preview: PhotoPreviewView(model: model)
-                case .result(let result): ResultView(result: result, onScanAgain: model.scanAgain)
-                }
-            }
+            .navigationDestination(for: AppRoute.self) { AppRouteView(route: $0) }
         }
         .fullScreenCover(item: $camera) { camera in
             CameraView(model: camera) { data in Task { await model.usePhoto(data) } }

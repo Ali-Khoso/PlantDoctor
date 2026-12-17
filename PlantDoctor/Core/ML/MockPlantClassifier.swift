@@ -2,13 +2,16 @@ import UIKit
 
 /// Stands in until the trained model exists. The same photo always gets the same made-up answer.
 struct MockPlantClassifier: PlantClassifier {
+    /// Saved with each scan, so old demo results stay marked after the real model arrives.
+    static let version = "demo"
+
     let isDemo = true
     let labels: [String]
     /// A short pause, so the progress state is visible during development.
     var delay: Duration = .milliseconds(350)
 
     func modelInfo() async throws -> ModelInfo {
-        ModelInfo(name: "Demo", version: "demo")
+        ModelInfo(name: "Demo", version: Self.version)
     }
 
     func classify(_ image: UIImage, topK: Int) async throws -> [Prediction] {
