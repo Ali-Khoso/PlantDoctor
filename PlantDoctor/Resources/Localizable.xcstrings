@@ -788,6 +788,17 @@
         }
       }
     },
+    "Sample leaf photos: PlantVillage dataset, CC BY-SA 3.0." : {
+      "comment" : "Urdu needs native-speaker review",
+      "localizations" : {
+        "ur" : {
+          "stringUnit" : {
+            "state" : "needs_review",
+            "value" : "پتوں کی نمونہ تصاویر: PlantVillage ڈیٹا سیٹ، لائسنس CC BY-SA 3.0۔"
+          }
+        }
+      }
+    },
     "Save scans to history" : {
       "comment" : "Urdu needs native-speaker review",
       "localizations" : {

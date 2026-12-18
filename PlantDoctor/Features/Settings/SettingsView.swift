@@ -63,6 +63,7 @@ struct AboutView: View {
                 }
                 Section {
                     Text("The model is designed for the PlantVillage dataset by Hughes and Salathé (2015), with 38 classes across 14 crops.")
+                    if !dependencies.classifier.isDemo { Text("Sample leaf photos: PlantVillage dataset, CC BY-SA 3.0.") }
                 } header: { Text("Dataset") }
                 Section {
                     Text("The training photos show single leaves on plain backgrounds. Results on photos taken outdoors will be less accurate.")

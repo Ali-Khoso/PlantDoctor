@@ -17,7 +17,9 @@ An offline iPhone app that looks at a photo of a plant leaf, names the plant and
 
 These screenshots were rendered on a Mac at iPhone size, so the tab bar is not shown.
 
-> **The app currently uses a demo model.** Its results are made up, and the app labels them as such. Real results need the trained Core ML model (see [Add the trained model](#add-the-trained-model)).
+The app runs a real Core ML model trained on 38 PlantVillage classes. It gets 99.7% of held-out **lab photos** right. Photos with busy backgrounds do far worse: about 62% in an artificial test. Treat every answer as a hint, not a diagnosis. The model comes from the separate PlantDoctor-Model project.
+
+The screenshots above were taken with the earlier demo model.
 
 ## Run it
 
@@ -35,12 +37,15 @@ Run the tests with **Cmd-U**, or with the command below, using any simulator you
 xcodebuild test -project PlantDoctor.xcodeproj -scheme PlantDoctor -destination 'platform=iOS Simulator,name=iPhone 16'
 ```
 
-## Add the trained model
+## Update the model
 
-1. Name the file `PlantDiseaseClassifier.mlpackage` (or `.mlmodel`) and put it anywhere inside the `PlantDoctor/` folder. Xcode picks it up by itself.
-2. Replace `PlantDoctor/Resources/labels.json` with the one from the training project.
-3. Build and run. The demo badge disappears, and Settings > About shows the model's name and version.
-4. Put 10 reference photos in `PlantDoctor/Resources/SampleImages/`, plus an `expected.json` like `{ "reference_01.jpg": "Tomato___Early_blight" }`. `ReferenceImageTests` then starts running and compares the app with the Python project.
+Copy these from the training project's `handoff/` folder into `PlantDoctor/Resources/`, replacing the old ones:
+
+1. `PlantDiseaseClassifier.mlpackage`
+2. `labels.json`
+3. Everything in `SampleImages/`: 10 reference photos, `expected.json` and `CREDITS.md`
+
+Run the tests. `ReferenceImageTests` checks that the app gives the same answers as the Python project. Settings > About shows the model's version. Without a model file, the app falls back to a demo model with made-up results and labels them as such.
 
 The model must be an image classifier with class labels as its output. If known photos give wrong answers, check the input scaling and normalization used in training first.
 
@@ -50,7 +55,7 @@ The model must be an image classifier with class labels as its output. If known 
 - **The model only knows 38 classes.** It will still guess when shown another plant, or something that is not a leaf.
 - **Urdu text needs native-speaker review.** This covers both `disease_info.json` and `Localizable.xcstrings`.
 - **Disease advice is general guidance.** It should be checked by an agronomist before public release.
-- The sample leaves are drawings, not photos, and are only useful with the demo model.
+- The sample leaves appear only in debug builds, or when the demo model is active. The photos are from PlantVillage, CC BY-SA 3.0 ([credits](PlantDoctor/Resources/SampleImages/CREDITS.md)).
 
 ## More
 

@@ -13,7 +13,7 @@ struct ScanHomeView: View {
                 VStack(spacing: 22) {
                     hero
                     actions
-                    if showsSamples { SampleLeavesRow { data in Task { await model.usePhoto(data) } } }
+                    if showsSamples { SampleLeavesRow(isDemo: model.classifier.isDemo) { data in Task { await model.usePhoto(data) } } }
                     tips
                 }
                 .padding(20)
@@ -81,7 +81,7 @@ struct ScanHomeView: View {
         .glassCard()
     }
 
-    /// The bundled drawings help in the Simulator, which has no camera. They are not useful with the real model.
+    /// Samples help in the Simulator, which has no camera. Release builds with the real model hide them.
     private var showsSamples: Bool {
         #if DEBUG
         true
@@ -92,22 +92,27 @@ struct ScanHomeView: View {
 }
 
 struct SampleLeavesRow: View {
+    let isDemo: Bool
     let onSelect: (Data?) -> Void
 
-    private static let names = (1...6).map { "sample_leaf_\($0)" }
+    private static let drawings = (1...6).map { "sample_leaf_\($0)" }
+    private static let photos = (1...10).map { String(format: "reference_%02d", $0) }
+
+    /// The real model only makes sense of real photos, so the drawings are for the demo model.
+    private var names: [String] { isDemo ? Self.drawings : Self.photos }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 10) {
             Text("Try a sample leaf").font(.headline)
             ScrollView(.horizontal) {
                 HStack(spacing: 12) {
-                    ForEach(Array(Self.names.enumerated()), id: \.element) { index, name in
+                    ForEach(Array(names.enumerated()), id: \.element) { index, name in
                         Button { onSelect(Self.data(name)) } label: {
                             SampleThumbnail(name: name)
                         }
                         .buttonStyle(.plain)
                         .accessibilityLabel(Text("Sample leaf \(index + 1)"))
-                        .accessibilityIdentifier(name)
+                        .accessibilityIdentifier("sample_leaf_\(index + 1)")
                     }
                 }
             }
