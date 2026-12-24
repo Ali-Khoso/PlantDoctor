@@ -21,6 +21,18 @@ The app runs a real Core ML model trained on 38 PlantVillage classes. It gets 99
 
 The screenshots above were taken with the earlier demo model.
 
+## Download the project
+
+**Clone it with Git:**
+
+```bash
+git clone https://github.com/Ali-Khoso/PlantDoctor.git
+cd PlantDoctor
+```
+
+**Or download it without Git:** click the green **Code** button at the top of this page, choose **Download ZIP**, extract it and open the `PlantDoctor-main` folder.
+
+
 ## Run it
 
 You need a Mac with Xcode 16 or newer. Use Xcode 26 or newer to get Liquid Glass; older versions fall back to standard blur materials.
